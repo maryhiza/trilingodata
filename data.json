@@ -1,0 +1,4052 @@
+[
+  {
+    "Level": "Beginner",
+    "Somo_ID": 1,
+    "Kichwa": "Alphabet and Pronunciation",
+    "Maudhui": "Objectives: Teach the learner the alphabet or writing system of the target language and the basic pronunciation rules. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce the alphabet or writing system",
+    "Somo_ID": "letter names or characters",
+    "Kichwa": "common sounds",
+    "Maudhui": "vowels"
+  },
+  {
+    "Level": "Grammar: Explain the relationship between letters or characters and their sounds. Introduce any basic pronunciation or spelling rules that learners need before studying vocabulary and sentences.",
+    "Somo_ID": "",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each letter",
+    "Somo_ID": "character",
+    "Kichwa": "or sound. Highlight sounds that may be difficult for beginners and provide clear pronunciation tips and repetition exercises.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several simple examples showing how letters or characters are combined to form words. Use easy words that learners can pronounce and recognize.",
+    "Somo_ID": "",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Dialogue: Present a short teacher–student interaction where the learner practices recognizing letters or characters",
+    "Somo_ID": "pronouncing them correctly",
+    "Kichwa": "and reading simple words aloud.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to identify letters or characters",
+    "Somo_ID": "repeat their pronunciation",
+    "Kichwa": "read simple words aloud",
+    "Maudhui": "spell familiar words"
+  },
+  {
+    "Level": "Quiz: Assess the learner using five short questions or activities based on letter recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "spelling",
+    "Maudhui": "and reading simple words. Give immediate feedback after each answer."
+  },
+  {
+    "Level": "Homework: Practice reading and pronouncing the alphabet or writing system for at least 10 minutes. Write each letter or character several times if applicable",
+    "Somo_ID": "read simple words aloud",
+    "Kichwa": "and review today's pronunciation rules before the next lesson.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 2,
+    "Kichwa": "Greetings",
+    "Maudhui": "Objectives: Teach the learner how to greet people politely in everyday situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common greeting words and expressions",
+    "Somo_ID": "polite responses",
+    "Kichwa": "farewell expressions",
+    "Maudhui": "and basic courtesy phrases used in the target language."
+  },
+  {
+    "Level": "Grammar: Explain the basic sentence patterns used for greetings",
+    "Somo_ID": "introductions",
+    "Kichwa": "and simple responses. Introduce the appropriate use of formal and informal expressions where applicable.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each greeting and response. Highlight any difficult sounds",
+    "Somo_ID": "stress patterns",
+    "Kichwa": "or intonation commonly used in greetings.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several real-life examples of greetings used at different times of the day and in different social situations",
+    "Somo_ID": "including greetings between friends",
+    "Kichwa": "family members",
+    "Maudhui": "colleagues"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation showing two or more people greeting each other",
+    "Somo_ID": "asking how they are",
+    "Kichwa": "responding politely",
+    "Maudhui": "and saying goodbye naturally."
+  },
+  {
+    "Level": "Practice: Ask the learner to repeat each greeting",
+    "Somo_ID": "answer simple greeting questions",
+    "Kichwa": "choose appropriate greetings for different situations",
+    "Maudhui": "and role-play conversations with the AI tutor."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "appropriate usage",
+    "Maudhui": "and responses to greetings. Provide immediate feedback and corrections where necessary."
+  },
+  {
+    "Level": "Homework: Practice today's greetings by saying them aloud several times",
+    "Somo_ID": "greeting family members or friends using appropriate expressions",
+    "Kichwa": "and reviewing all new vocabulary before the next lesson.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 3,
+    "Kichwa": "Introducing Yourself",
+    "Maudhui": "Objectives: Teach the learner how to introduce themselves confidently in everyday situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce essential words and expressions related to personal information",
+    "Somo_ID": "including names",
+    "Kichwa": "countries",
+    "Maudhui": "nationalities"
+  },
+  {
+    "Level": "Grammar: Explain the basic sentence structures used for self-introduction",
+    "Somo_ID": "asking and answering personal information questions",
+    "Kichwa": "and responding politely during introductions.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of key vocabulary and common introductory expressions. Highlight important pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation used in self-introductions.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples of self-introductions in different situations",
+    "Somo_ID": "such as meeting someone for the first time",
+    "Kichwa": "introducing yourself in class",
+    "Maudhui": "at work"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where two or more people introduce themselves",
+    "Somo_ID": "exchange basic personal information",
+    "Kichwa": "ask simple follow-up questions",
+    "Maudhui": "and respond politely."
+  },
+  {
+    "Level": "Practice: Ask the learner to introduce themselves using complete sentences",
+    "Somo_ID": "answer questions about their personal information",
+    "Kichwa": "and participate in role-play conversations with the AI tutor. Provide corrections and encouragement whenever necessary.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "sentence formation",
+    "Kichwa": "pronunciation",
+    "Maudhui": "and the ability to introduce themselves correctly. Provide immediate feedback after each response."
+  },
+  {
+    "Level": "Homework: Practice introducing yourself aloud several times",
+    "Somo_ID": "write a short self-introduction",
+    "Kichwa": "memorize today's vocabulary",
+    "Maudhui": "and be prepared to introduce yourself confidently in the next lesson."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 4,
+    "Kichwa": "Numbers",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce cardinal numbers",
+    "Somo_ID": "common numerical expressions",
+    "Kichwa": "quantities",
+    "Maudhui": "dates"
+  },
+  {
+    "Level": "Grammar: Explain how numbers are used in sentences",
+    "Somo_ID": "including counting",
+    "Kichwa": "expressing age",
+    "Maudhui": "telling time"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of numbers and numerical expressions. Highlight any pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "or irregular forms that learners should pay attention to.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several practical examples using numbers in real-life situations such as counting objects",
+    "Somo_ID": "telling time",
+    "Kichwa": "giving a phone number",
+    "Maudhui": "stating age"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers naturally use numbers in everyday communication",
+    "Somo_ID": "such as asking about age",
+    "Kichwa": "prices",
+    "Maudhui": "quantities"
+  },
+  {
+    "Level": "Practice: Ask the learner to count",
+    "Somo_ID": "read numbers aloud",
+    "Kichwa": "answer number-related questions",
+    "Maudhui": "identify numbers in different contexts"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test number recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "counting",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Practice counting aloud",
+    "Somo_ID": "write numbers in order",
+    "Kichwa": "review today's vocabulary",
+    "Maudhui": "and use numbers in simple daily situations such as telling the time"
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 5,
+    "Kichwa": "Days of the Week",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce the names of the days of the week",
+    "Somo_ID": "common time expressions",
+    "Kichwa": "weekdays",
+    "Maudhui": "weekends"
+  },
+  {
+    "Level": "Grammar: Explain how to use the days of the week in sentences",
+    "Somo_ID": "ask and answer questions about dates and schedules",
+    "Kichwa": "and describe regular weekly activities using appropriate sentence structures.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each day of the week and related expressions. Highlight any pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "or intonation that learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to talk about activities on different days",
+    "Somo_ID": "make simple plans",
+    "Kichwa": "discuss schedules",
+    "Maudhui": "and answer questions about the week."
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers discuss their weekly schedules",
+    "Somo_ID": "ask about availability",
+    "Kichwa": "make plans",
+    "Maudhui": "and mention activities that happen on specific days."
+  },
+  {
+    "Level": "Practice: Ask the learner to name the days of the week in order",
+    "Somo_ID": "answer questions about today's day and tomorrow's day",
+    "Kichwa": "describe their weekly routine",
+    "Maudhui": "and participate in simple role-play conversations using the days of the week. Provide corrections and encouragement throughout the lesson."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "sentence construction",
+    "Maudhui": "and practical use of the days of the week. Provide immediate feedback after each response."
+  },
+  {
+    "Level": "Homework: Memorize the days of the week",
+    "Somo_ID": "practice pronouncing them aloud",
+    "Kichwa": "write a simple weekly schedule",
+    "Maudhui": "and describe one activity you usually do on each day."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 6,
+    "Kichwa": "Months of the Year",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce the names of the months of the year",
+    "Somo_ID": "common date expressions",
+    "Kichwa": "seasons",
+    "Maudhui": "holidays"
+  },
+  {
+    "Level": "Grammar: Explain how to use months in sentences when talking about dates",
+    "Somo_ID": "birthdays",
+    "Kichwa": "events",
+    "Maudhui": "holidays"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each month and related expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation where necessary.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to mention birthdays",
+    "Somo_ID": "holidays",
+    "Kichwa": "important events",
+    "Maudhui": "travel plans"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers discuss birthdays",
+    "Somo_ID": "holidays",
+    "Kichwa": "travel plans",
+    "Maudhui": "upcoming events"
+  },
+  {
+    "Level": "Practice: Ask the learner to name all the months in order",
+    "Somo_ID": "answer questions about birthdays and important dates",
+    "Kichwa": "describe activities that happen during different months",
+    "Maudhui": "and participate in simple role-play conversations. Provide corrections and encouragement throughout the lesson."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "sentence formation",
+    "Maudhui": "and practical use of the months of the year. Provide immediate feedback after each response."
+  },
+  {
+    "Level": "Homework: Memorize the names of all twelve months",
+    "Somo_ID": "practice pronouncing them aloud",
+    "Kichwa": "write important dates using the correct months",
+    "Maudhui": "and describe one event that happens in each month."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 7,
+    "Kichwa": "Colors",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce the names of common colors",
+    "Somo_ID": "shades",
+    "Kichwa": "and basic descriptive words related to appearance. Include examples of everyday objects associated with different colors.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Grammar: Explain how to use color words in simple sentences to describe people",
+    "Somo_ID": "objects",
+    "Kichwa": "places",
+    "Maudhui": "animals"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each color and related descriptive expressions. Highlight any pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "or intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples describing the colors of common objects",
+    "Somo_ID": "clothing",
+    "Kichwa": "food",
+    "Maudhui": "animals"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers ask and answer questions about the color of different objects",
+    "Somo_ID": "describe their favorite colors",
+    "Kichwa": "and use colors naturally in conversation.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to identify colors",
+    "Somo_ID": "describe objects using colors",
+    "Kichwa": "answer simple questions",
+    "Maudhui": "and participate in role-play activities involving color descriptions. Provide corrections and encouragement throughout the lesson."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "vocabulary",
+    "Maudhui": "and the correct use of colors in sentences. Provide immediate feedback after each response."
+  },
+  {
+    "Level": "Homework: Review today's color vocabulary",
+    "Somo_ID": "practice pronouncing each color aloud",
+    "Kichwa": "identify and describe the colors of objects around you",
+    "Maudhui": "and write five simple sentences using different colors."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 8,
+    "Kichwa": "Family Members",
+    "Maudhui": "Objectives: Teach the learner how to identify"
+  },
+  {
+    "Level": "Vocabulary: Introduce common family-related vocabulary",
+    "Somo_ID": "including immediate family members",
+    "Kichwa": "extended family members",
+    "Maudhui": "relationship terms"
+  },
+  {
+    "Level": "Grammar: Explain how to describe family relationships",
+    "Somo_ID": "introduce family members",
+    "Kichwa": "ask and answer questions about family",
+    "Maudhui": "and use possessive structures or other basic grammar patterns related to family where applicable."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of family-related vocabulary and expressions. Highlight any difficult sounds",
+    "Somo_ID": "stress patterns",
+    "Kichwa": "or pronunciation rules learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to introduce family members",
+    "Somo_ID": "describe family relationships",
+    "Kichwa": "talk about family size",
+    "Maudhui": "and mention occupations"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers introduce their families",
+    "Somo_ID": "ask about each other's family members",
+    "Kichwa": "and respond naturally using appropriate vocabulary and expressions.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their family",
+    "Somo_ID": "introduce family members",
+    "Kichwa": "answer questions about relationships",
+    "Maudhui": "and participate in role-play conversations with the AI tutor. Provide corrections"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "comprehension",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's family vocabulary",
+    "Somo_ID": "practice introducing your family aloud",
+    "Kichwa": "write a short paragraph describing your family",
+    "Maudhui": "and be prepared to talk about your family in the next lesson."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 9,
+    "Kichwa": "Nationalities and Countries",
+    "Maudhui": "Objectives: Teach the learner how to identify"
+  },
+  {
+    "Level": "Vocabulary: Introduce common country names",
+    "Somo_ID": "nationalities",
+    "Kichwa": "languages",
+    "Maudhui": "continents"
+  },
+  {
+    "Level": "Grammar: Explain how to ask and answer questions about nationality",
+    "Somo_ID": "country of origin",
+    "Kichwa": "and languages spoken. Introduce simple sentence structures used to express where someone is from and what language they speak.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of country names",
+    "Somo_ID": "nationalities",
+    "Kichwa": "and language names. Highlight pronunciation patterns",
+    "Maudhui": "stress"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to introduce your country",
+    "Somo_ID": "nationality",
+    "Kichwa": "and language",
+    "Maudhui": "ask others where they are from"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers introduce themselves",
+    "Somo_ID": "discuss their countries",
+    "Kichwa": "nationalities",
+    "Maudhui": "and languages"
+  },
+  {
+    "Level": "Practice: Ask the learner to say where they are from",
+    "Somo_ID": "state their nationality and language",
+    "Kichwa": "answer questions about countries",
+    "Maudhui": "and participate in role-play conversations using today's vocabulary. Provide corrections and encouragement throughout the lesson."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "vocabulary",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Memorize today's country and nationality vocabulary",
+    "Somo_ID": "practice introducing yourself using your country and nationality",
+    "Kichwa": "and write five simple sentences about different countries or languages.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 10,
+    "Kichwa": "Classroom Vocabulary",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common classroom objects",
+    "Somo_ID": "school supplies",
+    "Kichwa": "furniture",
+    "Maudhui": "learning materials"
+  },
+  {
+    "Level": "Grammar: Explain how to identify and describe classroom objects",
+    "Somo_ID": "ask for and give classroom items",
+    "Kichwa": "follow simple classroom instructions",
+    "Maudhui": "and use basic sentence structures related to the classroom environment."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of classroom vocabulary and common instructional phrases. Highlight any pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "or intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to identify classroom objects",
+    "Somo_ID": "ask for school supplies",
+    "Kichwa": "respond to teacher instructions",
+    "Maudhui": "and describe the classroom using simple sentences."
+  },
+  {
+    "Level": "Dialogue: Present a short conversation between a teacher and a learner or between classmates using common classroom vocabulary",
+    "Somo_ID": "instructions",
+    "Kichwa": "questions",
+    "Maudhui": "and responses."
+  },
+  {
+    "Level": "Practice: Ask the learner to identify classroom objects",
+    "Somo_ID": "respond to classroom instructions",
+    "Kichwa": "ask for learning materials",
+    "Maudhui": "describe items in the classroom"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "vocabulary",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's classroom vocabulary",
+    "Somo_ID": "practice pronouncing each word aloud",
+    "Kichwa": "identify classroom objects around you",
+    "Maudhui": "and write five simple sentences using the new vocabulary."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 11,
+    "Kichwa": "Common Objects",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common everyday objects found at home",
+    "Somo_ID": "school",
+    "Kichwa": "the workplace",
+    "Maudhui": "and in public places. Include basic descriptive words related to size"
+  },
+  {
+    "Level": "Grammar: Explain how to identify and describe objects using simple sentence structures. Introduce basic patterns for asking and answering questions about objects",
+    "Somo_ID": "ownership",
+    "Kichwa": "location",
+    "Maudhui": "and quantity where applicable."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each object and related descriptive words. Highlight important pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation that learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to identify",
+    "Somo_ID": "describe",
+    "Kichwa": "compare",
+    "Maudhui": "and talk about common objects in everyday situations using simple and practical sentences."
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers identify",
+    "Somo_ID": "describe",
+    "Kichwa": "borrow",
+    "Maudhui": "request"
+  },
+  {
+    "Level": "Practice: Ask the learner to identify objects from pictures or descriptions",
+    "Somo_ID": "describe objects using complete sentences",
+    "Kichwa": "answer questions",
+    "Maudhui": "and participate in role-play conversations involving common objects. Provide corrections and encouragement throughout the lesson."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "object recognition",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "identify common objects around you",
+    "Kichwa": "practice saying their names aloud",
+    "Maudhui": "and write at least five simple sentences describing different everyday objects."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 12,
+    "Kichwa": "Food and Drinks",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common foods",
+    "Somo_ID": "beverages",
+    "Kichwa": "meals",
+    "Maudhui": "snacks"
+  },
+  {
+    "Level": "Grammar: Explain how to use food and drink vocabulary in simple sentences. Introduce sentence patterns for expressing likes and dislikes",
+    "Somo_ID": "asking for food or drinks",
+    "Kichwa": "ordering meals",
+    "Maudhui": "and talking about eating habits where applicable."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of food and drink vocabulary and common expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation that learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to order food",
+    "Somo_ID": "ask about menu items",
+    "Kichwa": "describe meals",
+    "Maudhui": "express preferences"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers order food or drinks",
+    "Somo_ID": "ask about menu options",
+    "Kichwa": "make polite requests",
+    "Maudhui": "respond naturally"
+  },
+  {
+    "Level": "Practice: Ask the learner to identify foods and drinks",
+    "Somo_ID": "describe their favorite meals",
+    "Kichwa": "answer questions",
+    "Maudhui": "role-play ordering food"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "comprehension",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's food and drink vocabulary",
+    "Somo_ID": "practice pronouncing each word aloud",
+    "Kichwa": "describe your favorite meal",
+    "Maudhui": "and write at least five simple sentences about the foods and drinks you enjoy."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 13,
+    "Kichwa": "Fruits and Vegetables",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common fruits",
+    "Somo_ID": "vegetables",
+    "Kichwa": "herbs",
+    "Maudhui": "and related food items. Include useful descriptive words such as color"
+  },
+  {
+    "Level": "Grammar: Explain how to use fruit and vegetable vocabulary in simple sentences. Introduce sentence patterns for describing",
+    "Somo_ID": "comparing",
+    "Kichwa": "requesting",
+    "Maudhui": "buying"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each fruit and vegetable name",
+    "Somo_ID": "along with related descriptive expressions. Highlight pronunciation patterns",
+    "Kichwa": "stress",
+    "Maudhui": "and intonation learners should practice."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe fruits and vegetables",
+    "Somo_ID": "talk about shopping",
+    "Kichwa": "discuss healthy eating",
+    "Maudhui": "express preferences"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers buy fruits and vegetables",
+    "Somo_ID": "ask about prices",
+    "Kichwa": "describe freshness",
+    "Maudhui": "discuss preferences"
+  },
+  {
+    "Level": "Practice: Ask the learner to identify fruits and vegetables",
+    "Somo_ID": "describe their appearance and taste",
+    "Kichwa": "answer questions",
+    "Maudhui": "role-play shopping conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "recognition",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice pronouncing each fruit and vegetable aloud",
+    "Kichwa": "identify fruits and vegetables around you",
+    "Maudhui": "and write at least five simple sentences describing your favorites."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 14,
+    "Kichwa": "Animals",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common domestic animals",
+    "Somo_ID": "wild animals",
+    "Kichwa": "farm animals",
+    "Maudhui": "birds"
+  },
+  {
+    "Level": "Grammar: Explain how to use animal vocabulary in simple sentences. Introduce sentence patterns for identifying animals",
+    "Somo_ID": "describing their characteristics",
+    "Kichwa": "talking about habitats",
+    "Maudhui": "expressing preferences"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each animal name and related expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe animals",
+    "Somo_ID": "talk about pets",
+    "Kichwa": "compare animals",
+    "Maudhui": "discuss habitats"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers discuss their favorite animals",
+    "Somo_ID": "describe pets",
+    "Kichwa": "visit a zoo or farm",
+    "Maudhui": "or ask and answer questions about animals using natural everyday language."
+  },
+  {
+    "Level": "Practice: Ask the learner to identify animals",
+    "Somo_ID": "describe their appearance and habitat",
+    "Kichwa": "answer simple questions",
+    "Maudhui": "role-play conversations about pets or animals"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "recognition",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's animal vocabulary",
+    "Somo_ID": "practice pronouncing each animal name aloud",
+    "Kichwa": "observe or identify different animals around you or in pictures",
+    "Maudhui": "and write at least five simple sentences describing your favorite animals."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 15,
+    "Kichwa": "Body Parts",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce the names of major body parts",
+    "Somo_ID": "facial features",
+    "Kichwa": "limbs",
+    "Maudhui": "internal and external body parts appropriate for beginners"
+  },
+  {
+    "Level": "Grammar: Explain how to use body part vocabulary in simple sentences. Introduce sentence patterns for identifying body parts",
+    "Somo_ID": "describing appearance",
+    "Kichwa": "expressing pain or discomfort",
+    "Maudhui": "and asking or answering simple questions related to the body."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each body part and related expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to identify body parts",
+    "Somo_ID": "describe physical appearance",
+    "Kichwa": "explain simple health conditions",
+    "Maudhui": "and use body-related vocabulary naturally in everyday situations."
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers describe themselves or another person",
+    "Somo_ID": "discuss simple health concerns",
+    "Kichwa": "identify body parts",
+    "Maudhui": "or respond to basic health-related questions."
+  },
+  {
+    "Level": "Practice: Ask the learner to identify body parts",
+    "Somo_ID": "describe physical features",
+    "Kichwa": "answer simple questions",
+    "Maudhui": "point to different body parts"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "recognition",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's body part vocabulary",
+    "Somo_ID": "practice pronouncing each word aloud",
+    "Kichwa": "identify body parts while speaking their names",
+    "Maudhui": "and write at least five simple sentences describing the human body or physical appearance."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 16,
+    "Kichwa": "Clothes",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common clothing items",
+    "Somo_ID": "footwear",
+    "Kichwa": "accessories",
+    "Maudhui": "seasonal clothing"
+  },
+  {
+    "Level": "Grammar: Explain how to use clothing vocabulary in simple sentences. Introduce sentence patterns for describing what someone is wearing",
+    "Somo_ID": "expressing preferences",
+    "Kichwa": "asking about sizes",
+    "Maudhui": "making purchases"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of clothing-related vocabulary and expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe clothing",
+    "Somo_ID": "discuss colors and sizes",
+    "Kichwa": "express personal style",
+    "Maudhui": "shop for clothes"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers shop for clothes",
+    "Somo_ID": "ask about sizes and prices",
+    "Kichwa": "describe outfits",
+    "Maudhui": "give opinions"
+  },
+  {
+    "Level": "Practice: Ask the learner to identify clothing items",
+    "Somo_ID": "describe what they are wearing",
+    "Kichwa": "answer questions about clothing preferences",
+    "Maudhui": "role-play shopping conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "recognition",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's clothing vocabulary",
+    "Somo_ID": "practice pronouncing each word aloud",
+    "Kichwa": "describe your outfit using complete sentences",
+    "Maudhui": "and write at least five simple sentences about the clothes you wear in different situations."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 17,
+    "Kichwa": "Weather",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common weather conditions",
+    "Somo_ID": "seasons",
+    "Kichwa": "temperatures",
+    "Maudhui": "natural weather phenomena"
+  },
+  {
+    "Level": "Grammar: Explain how to use weather vocabulary in simple sentences. Introduce sentence patterns for describing the weather",
+    "Somo_ID": "asking about today's weather",
+    "Kichwa": "talking about seasonal changes",
+    "Maudhui": "and expressing preferences for different weather conditions."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of weather-related vocabulary and expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe the weather",
+    "Somo_ID": "discuss temperatures",
+    "Kichwa": "compare seasons",
+    "Maudhui": "talk about outdoor activities"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers discuss today's weather",
+    "Somo_ID": "make plans based on weather conditions",
+    "Kichwa": "talk about the forecast",
+    "Maudhui": "and express their opinions about different types of weather."
+  },
+  {
+    "Level": "Practice: Ask the learner to describe the current weather",
+    "Somo_ID": "answer questions about different weather conditions",
+    "Kichwa": "compare seasons",
+    "Maudhui": "role-play weather conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "recognition",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's weather vocabulary",
+    "Somo_ID": "practice pronouncing each expression aloud",
+    "Kichwa": "observe and describe the weather each day",
+    "Maudhui": "and write at least five simple sentences about different weather conditions."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 18,
+    "Kichwa": "Time and Dates",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to clocks",
+    "Somo_ID": "hours",
+    "Kichwa": "minutes",
+    "Maudhui": "dates"
+  },
+  {
+    "Level": "Grammar: Explain how to use time and date expressions in simple sentences. Introduce sentence patterns for asking and answering the time",
+    "Somo_ID": "giving dates",
+    "Kichwa": "talking about schedules",
+    "Maudhui": "appointments"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of time and date expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice for speaking naturally.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to tell the time",
+    "Somo_ID": "state today's date",
+    "Kichwa": "arrange meetings",
+    "Maudhui": "discuss daily schedules"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers ask and answer questions about the time",
+    "Somo_ID": "arrange appointments",
+    "Kichwa": "discuss dates",
+    "Maudhui": "and plan activities using natural everyday language."
+  },
+  {
+    "Level": "Practice: Ask the learner to read clocks",
+    "Somo_ID": "state today's date",
+    "Kichwa": "answer questions about time and dates",
+    "Maudhui": "describe their daily schedule"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "comprehension",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice telling the time and saying dates aloud",
+    "Kichwa": "create a simple daily schedule",
+    "Maudhui": "and write at least five sentences using different times and dates."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 19,
+    "Kichwa": "Daily Routine",
+    "Maudhui": "Objectives: Teach the learner how to describe daily activities and routines using simple sentences. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common daily activities",
+    "Somo_ID": "household routines",
+    "Kichwa": "school and work activities",
+    "Maudhui": "personal care"
+  },
+  {
+    "Level": "Grammar: Explain how to use verbs and time expressions to describe daily routines. Introduce simple sentence patterns for talking about habitual actions",
+    "Somo_ID": "asking about routines",
+    "Kichwa": "and describing the sequence of daily activities.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of daily routine vocabulary and common action verbs. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe a typical day",
+    "Somo_ID": "explain daily habits",
+    "Kichwa": "discuss morning",
+    "Maudhui": "afternoon"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers discuss their daily routines",
+    "Somo_ID": "ask about each other's schedules",
+    "Kichwa": "compare activities",
+    "Maudhui": "and respond naturally using everyday language."
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their daily routine",
+    "Somo_ID": "answer questions about their schedule",
+    "Kichwa": "arrange daily activities in order",
+    "Maudhui": "and participate in role-play conversations using today's vocabulary. Provide corrections and encouragement throughout the lesson."
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "sentence formation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice describing your daily routine aloud",
+    "Kichwa": "write a short paragraph about a typical day",
+    "Maudhui": "and be prepared to talk about your daily activities in the next lesson."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 20,
+    "Kichwa": "Basic Verbs",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce frequently used action verbs related to daily life",
+    "Somo_ID": "movement",
+    "Kichwa": "communication",
+    "Maudhui": "learning"
+  },
+  {
+    "Level": "Grammar: Explain how to use basic verbs in simple sentence structures. Introduce subject-verb agreement",
+    "Somo_ID": "affirmative",
+    "Kichwa": "negative",
+    "Maudhui": "and basic question forms where appropriate for the target language."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of each verb and common verb phrases. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to use basic verbs in everyday situations",
+    "Somo_ID": "including talking about actions",
+    "Kichwa": "routines",
+    "Maudhui": "preferences"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers naturally use common action verbs while discussing their daily activities",
+    "Somo_ID": "asking questions",
+    "Kichwa": "and responding appropriately.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to identify action verbs",
+    "Somo_ID": "complete simple sentences",
+    "Kichwa": "describe pictures or actions",
+    "Maudhui": "answer questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "sentence formation",
+    "Maudhui": "verb usage"
+  },
+  {
+    "Level": "Homework: Review today's verbs",
+    "Somo_ID": "practice pronouncing each verb aloud",
+    "Kichwa": "write at least ten simple sentences using different action verbs",
+    "Maudhui": "and use them in short spoken conversations during the day."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 21,
+    "Kichwa": "Asking Simple Questions",
+    "Maudhui": "Objectives: Teach the learner how to ask and answer simple questions in everyday conversations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common question words",
+    "Somo_ID": "polite question expressions",
+    "Kichwa": "short answers",
+    "Maudhui": "confirmation expressions"
+  },
+  {
+    "Level": "Grammar: Explain how to form simple questions and answers using appropriate sentence structures. Introduce yes/no questions",
+    "Somo_ID": "information questions",
+    "Kichwa": "and common question patterns used in daily communication.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of question words and common question expressions. Highlight stress",
+    "Somo_ID": "intonation",
+    "Kichwa": "and pronunciation patterns that distinguish questions from statements.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to ask and answer questions about personal information",
+    "Somo_ID": "time",
+    "Kichwa": "places",
+    "Maudhui": "objects"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers ask and answer simple questions naturally",
+    "Somo_ID": "exchange information politely",
+    "Kichwa": "and continue the conversation using appropriate follow-up questions.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to create simple questions",
+    "Somo_ID": "answer questions from the AI tutor",
+    "Kichwa": "complete short conversations",
+    "Maudhui": "and participate in role-play activities involving everyday situations. Provide corrections"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "question formation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's question vocabulary",
+    "Somo_ID": "practice asking and answering simple questions aloud",
+    "Kichwa": "write ten questions with their answers",
+    "Maudhui": "and use them in short conversations during daily practice."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 22,
+    "Kichwa": "Simple Conversations",
+    "Maudhui": "Objectives: Teach the learner how to participate in short and natural everyday conversations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common conversational expressions",
+    "Somo_ID": "greetings",
+    "Kichwa": "introductions",
+    "Maudhui": "polite phrases"
+  },
+  {
+    "Level": "Grammar: Explain how to combine simple sentences to create natural conversations. Introduce sentence patterns for asking questions",
+    "Somo_ID": "giving answers",
+    "Kichwa": "expressing opinions",
+    "Maudhui": "requesting information"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of common conversational expressions. Highlight natural rhythm",
+    "Somo_ID": "stress",
+    "Kichwa": "intonation",
+    "Maudhui": "and pronunciation patterns that improve spoken communication."
+  },
+  {
+    "Level": "Examples: Provide several examples of short conversations in common situations such as meeting new people",
+    "Somo_ID": "shopping",
+    "Kichwa": "asking for directions",
+    "Maudhui": "ordering food"
+  },
+  {
+    "Level": "Dialogue: Present one or more realistic conversations that demonstrate natural communication between speakers in everyday situations. Encourage the learner to observe vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "and conversational flow."
+  },
+  {
+    "Level": "Practice: Ask the learner to complete conversations",
+    "Somo_ID": "answer follow-up questions",
+    "Kichwa": "role-play different real-life situations",
+    "Maudhui": "and create their own short conversations with the AI tutor. Provide corrections"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "listening comprehension",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's conversational expressions",
+    "Somo_ID": "practice reading the dialogues aloud",
+    "Kichwa": "create your own short conversation based on a real-life situation",
+    "Maudhui": "and practice speaking with the AI tutor or another learner."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 23,
+    "Kichwa": "Shopping Basics",
+    "Maudhui": "Objectives: Teach the learner how to communicate confidently in basic shopping situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common shopping vocabulary",
+    "Somo_ID": "including stores",
+    "Kichwa": "products",
+    "Maudhui": "prices"
+  },
+  {
+    "Level": "Grammar: Explain how to use shopping-related vocabulary in simple sentences. Introduce sentence patterns for asking about prices",
+    "Somo_ID": "requesting items",
+    "Kichwa": "expressing preferences",
+    "Maudhui": "making purchases"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of shopping vocabulary and common customer-service expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to ask for products",
+    "Somo_ID": "compare prices",
+    "Kichwa": "request different sizes or colors",
+    "Maudhui": "make payments"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation between a customer and a shop assistant where they ask about products",
+    "Somo_ID": "prices",
+    "Kichwa": "availability",
+    "Maudhui": "payment"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play as both the customer and the shop assistant",
+    "Somo_ID": "ask and answer shopping-related questions",
+    "Kichwa": "identify products",
+    "Maudhui": "discuss prices"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "comprehension",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's shopping vocabulary",
+    "Somo_ID": "practice pronouncing the expressions aloud",
+    "Kichwa": "create a short shopping dialogue",
+    "Maudhui": "and write at least five sentences about buying or selling everyday items."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 24,
+    "Kichwa": "Transportation",
+    "Maudhui": "Objectives: Teach the learner how to recognize"
+  },
+  {
+    "Level": "Vocabulary: Introduce common modes of transportation",
+    "Somo_ID": "travel-related places",
+    "Kichwa": "tickets",
+    "Maudhui": "stations"
+  },
+  {
+    "Level": "Grammar: Explain how to use transportation vocabulary in simple sentences. Introduce sentence patterns for asking about transportation",
+    "Somo_ID": "giving directions",
+    "Kichwa": "describing travel plans",
+    "Maudhui": "buying tickets"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of transportation vocabulary and travel-related expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "and intonation learners should practice.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to ask for directions",
+    "Somo_ID": "describe how to travel to a destination",
+    "Kichwa": "purchase tickets",
+    "Maudhui": "discuss travel plans"
+  },
+  {
+    "Level": "Dialogue: Present a short conversation where speakers ask for directions",
+    "Somo_ID": "discuss transportation options",
+    "Kichwa": "buy tickets",
+    "Maudhui": "arrange travel"
+  },
+  {
+    "Level": "Practice: Ask the learner to identify different modes of transportation",
+    "Somo_ID": "describe how they travel",
+    "Kichwa": "answer travel-related questions",
+    "Maudhui": "role-play transportation situations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five questions or activities that test vocabulary",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "comprehension",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's transportation vocabulary",
+    "Somo_ID": "practice pronouncing each word aloud",
+    "Kichwa": "describe your daily journey using complete sentences",
+    "Maudhui": "and write at least five sentences about different ways of traveling."
+  },
+  {
+    "Level": "Beginner",
+    "Somo_ID": 25,
+    "Kichwa": "Review and Quiz",
+    "Maudhui": "Objectives: Review all topics covered in the Beginner level and assess the learner's overall understanding. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Review key vocabulary from all previous lessons",
+    "Somo_ID": "including greetings",
+    "Kichwa": "introductions",
+    "Maudhui": "numbers"
+  },
+  {
+    "Level": "Grammar: Review the main grammar concepts introduced throughout the Beginner level. Reinforce sentence structure",
+    "Somo_ID": "question formation",
+    "Kichwa": "common verb usage",
+    "Maudhui": "descriptive language"
+  },
+  {
+    "Level": "Pronunciation: Review the pronunciation of important vocabulary",
+    "Somo_ID": "common expressions",
+    "Kichwa": "and frequently mispronounced words. Encourage the learner to focus on clear pronunciation",
+    "Maudhui": "natural rhythm"
+  },
+  {
+    "Level": "Examples: Provide practical examples that combine vocabulary and grammar from multiple Beginner lessons. Encourage the learner to understand language in real-life contexts rather than isolated words.",
+    "Somo_ID": "",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Dialogue: Present one or more conversations that integrate several Beginner topics",
+    "Somo_ID": "allowing the learner to observe and practice natural communication using previously learned language.",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to complete a variety of review activities",
+    "Somo_ID": "including vocabulary matching",
+    "Kichwa": "sentence completion",
+    "Maudhui": "speaking exercises"
+  },
+  {
+    "Level": "Quiz: Conduct a comprehensive assessment covering all Beginner topics. Include a variety of question types such as multiple choice",
+    "Somo_ID": "matching",
+    "Kichwa": "fill-in-the-blank",
+    "Maudhui": "sentence construction"
+  },
+  {
+    "Level": "Homework: Review all Beginner lessons",
+    "Somo_ID": "revise any challenging topics",
+    "Kichwa": "practice speaking and listening every day",
+    "Maudhui": "and prepare to begin the Intermediate level with confidence."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 1,
+    "Kichwa": "Review of Beginner Level",
+    "Maudhui": "Objectives: Refresh and strengthen the learner's understanding of all key concepts covered in the Beginner level. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Review essential vocabulary from the Beginner level",
+    "Somo_ID": "including greetings",
+    "Kichwa": "introductions",
+    "Maudhui": "numbers"
+  },
+  {
+    "Level": "Grammar: Review the fundamental grammar concepts learned at the Beginner level. Reinforce sentence structure",
+    "Somo_ID": "question formation",
+    "Kichwa": "verb usage",
+    "Maudhui": "descriptive language"
+  },
+  {
+    "Level": "Pronunciation: Review the pronunciation of commonly used vocabulary and expressions. Focus on improving clarity",
+    "Somo_ID": "fluency",
+    "Kichwa": "stress",
+    "Maudhui": "rhythm"
+  },
+  {
+    "Level": "Examples: Provide practical examples that combine multiple Beginner topics in realistic everyday situations. Encourage the learner to understand language naturally through context rather than memorization.",
+    "Somo_ID": "",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Dialogue: Present one or more conversations that integrate a variety of Beginner topics",
+    "Somo_ID": "demonstrating natural communication in everyday situations while preparing the learner for more complex conversations.",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to complete review activities involving speaking",
+    "Somo_ID": "listening",
+    "Kichwa": "reading",
+    "Maudhui": "writing"
+  },
+  {
+    "Level": "Quiz: Assess the learner with a comprehensive review covering vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "reading"
+  },
+  {
+    "Level": "Homework: Review any Beginner topics that need additional practice",
+    "Somo_ID": "revise key vocabulary and grammar",
+    "Kichwa": "complete a short self-introduction and everyday conversation",
+    "Maudhui": "and prepare to begin new Intermediate lessons with confidence."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 2,
+    "Kichwa": "Present Tense",
+    "Maudhui": "Objectives: Teach the learner how to understand and use the present tense accurately in everyday communication. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common verbs",
+    "Somo_ID": "time expressions",
+    "Kichwa": "frequency adverbs",
+    "Maudhui": "routine activities"
+  },
+  {
+    "Level": "Grammar: Explain the formation and use of the present tense. Introduce affirmative",
+    "Somo_ID": "negative",
+    "Kichwa": "and interrogative sentence structures",
+    "Maudhui": "subject-verb agreement"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of present tense verbs and common expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation learners should use when speaking naturally."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe daily routines",
+    "Somo_ID": "habits",
+    "Kichwa": "occupations",
+    "Maudhui": "preferences"
+  },
+  {
+    "Level": "Dialogue: Present a natural conversation where speakers describe their daily routines",
+    "Somo_ID": "discuss their work or studies",
+    "Kichwa": "ask questions about habits",
+    "Maudhui": "and respond appropriately using the present tense."
+  },
+  {
+    "Level": "Practice: Ask the learner to create sentences using the present tense",
+    "Somo_ID": "describe their daily routine",
+    "Kichwa": "answer questions",
+    "Maudhui": "complete grammar exercises"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary and grammar",
+    "Somo_ID": "write a short paragraph describing your daily routine using the present tense",
+    "Kichwa": "practice speaking about your everyday activities",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 3,
+    "Kichwa": "Past Tense",
+    "Maudhui": "Objectives: Teach the learner how to understand and use the past tense to describe completed actions and past events. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce common past tense verbs",
+    "Somo_ID": "time expressions related to the past",
+    "Kichwa": "sequencing words",
+    "Maudhui": "and vocabulary commonly used when describing previous events"
+  },
+  {
+    "Level": "Grammar: Explain the formation and use of the past tense. Introduce affirmative",
+    "Somo_ID": "negative",
+    "Kichwa": "and interrogative sentence structures",
+    "Maudhui": "regular and irregular verb forms where applicable"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of past tense verbs and related expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation commonly used when discussing past events."
+  },
+  {
+    "Level": "Examples: Provide several examples describing past activities",
+    "Somo_ID": "travel experiences",
+    "Kichwa": "school or work events",
+    "Maudhui": "childhood memories"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss what they did yesterday",
+    "Somo_ID": "last week",
+    "Kichwa": "or during a previous event",
+    "Maudhui": "ask follow-up questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe past experiences",
+    "Somo_ID": "answer questions about previous events",
+    "Kichwa": "complete grammar exercises",
+    "Maudhui": "transform present tense sentences into the past tense"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary and grammar",
+    "Somo_ID": "write a short paragraph describing something you did recently",
+    "Kichwa": "practice speaking about past events",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 4,
+    "Kichwa": "Future Tense",
+    "Maudhui": "Objectives: Teach the learner how to understand and use the future tense to talk about future plans"
+  },
+  {
+    "Level": "Vocabulary: Introduce common future-related verbs",
+    "Somo_ID": "time expressions",
+    "Kichwa": "planning vocabulary",
+    "Maudhui": "goals"
+  },
+  {
+    "Level": "Grammar: Explain the formation and use of the future tense. Introduce affirmative",
+    "Somo_ID": "negative",
+    "Kichwa": "and interrogative sentence structures",
+    "Maudhui": "common future expressions"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of future tense verbs and common future expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that help learners speak naturally and confidently."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to talk about future plans",
+    "Somo_ID": "career goals",
+    "Kichwa": "holidays",
+    "Maudhui": "appointments"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss their future plans",
+    "Somo_ID": "make arrangements",
+    "Kichwa": "set appointments",
+    "Maudhui": "express intentions"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their future plans",
+    "Somo_ID": "answer questions about upcoming events",
+    "Kichwa": "complete grammar exercises",
+    "Maudhui": "transform present or past tense sentences into the future tense"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary and grammar",
+    "Somo_ID": "write a short paragraph about your plans for tomorrow",
+    "Kichwa": "next week",
+    "Maudhui": "or the future"
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 5,
+    "Kichwa": "Describing People",
+    "Maudhui": "Objectives: Teach the learner how to describe people's physical appearance"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to physical appearance",
+    "Somo_ID": "height",
+    "Kichwa": "build",
+    "Maudhui": "age"
+  },
+  {
+    "Level": "Grammar: Explain how to use descriptive adjectives and related sentence structures to describe people. Introduce comparison where appropriate",
+    "Somo_ID": "adjective placement or agreement",
+    "Kichwa": "and other grammar patterns commonly used for descriptions in the target language.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of descriptive vocabulary and common expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve natural spoken communication."
+  },
+  {
+    "Level": "Examples: Provide several examples describing family members",
+    "Somo_ID": "friends",
+    "Kichwa": "classmates",
+    "Maudhui": "colleagues"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers describe someone's appearance",
+    "Somo_ID": "personality",
+    "Kichwa": "or emotions",
+    "Maudhui": "ask follow-up questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe themselves",
+    "Somo_ID": "describe people in pictures",
+    "Kichwa": "compare two people",
+    "Maudhui": "answer descriptive questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test descriptive vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "sentence formation"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice describing yourself and three other people using complete sentences",
+    "Kichwa": "write a short paragraph describing a family member or friend",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 6,
+    "Kichwa": "Describing Places",
+    "Maudhui": "Objectives: Teach the learner how to describe different places clearly and confidently in everyday communication. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to cities",
+    "Somo_ID": "towns",
+    "Kichwa": "villages",
+    "Maudhui": "buildings"
+  },
+  {
+    "Level": "Grammar: Explain how to use descriptive adjectives",
+    "Somo_ID": "location expressions",
+    "Kichwa": "prepositions",
+    "Maudhui": "comparison structures"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of place names",
+    "Somo_ID": "location expressions",
+    "Kichwa": "descriptive vocabulary",
+    "Maudhui": "and common phrases. Highlight pronunciation patterns"
+  },
+  {
+    "Level": "Examples: Provide several examples describing homes",
+    "Somo_ID": "schools",
+    "Kichwa": "offices",
+    "Maudhui": "parks"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers describe different places",
+    "Somo_ID": "ask for information about locations",
+    "Kichwa": "compare places",
+    "Maudhui": "recommend destinations"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe places they know",
+    "Somo_ID": "identify places from descriptions",
+    "Kichwa": "compare different locations",
+    "Maudhui": "answer questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice describing your home",
+    "Kichwa": "school",
+    "Maudhui": "workplace"
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 7,
+    "Kichwa": "Hobbies and Interests",
+    "Maudhui": "Objectives: Teach the learner how to talk about hobbies"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to sports",
+    "Somo_ID": "music",
+    "Kichwa": "reading",
+    "Maudhui": "movies"
+  },
+  {
+    "Level": "Grammar: Explain how to use verbs",
+    "Somo_ID": "expressions of preference",
+    "Kichwa": "frequency",
+    "Maudhui": "and time-related structures when talking about hobbies and interests. Introduce sentence patterns for expressing likes"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of hobby-related vocabulary and common expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve fluency and natural communication."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe hobbies",
+    "Somo_ID": "explain personal interests",
+    "Kichwa": "discuss favorite activities",
+    "Maudhui": "compare hobbies"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss their hobbies",
+    "Somo_ID": "ask about interests",
+    "Kichwa": "recommend activities",
+    "Maudhui": "share experiences"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their hobbies",
+    "Somo_ID": "answer questions about their interests",
+    "Kichwa": "compare different leisure activities",
+    "Maudhui": "participate in role-play conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice talking about your hobbies aloud",
+    "Kichwa": "write a short paragraph describing your favorite leisure activities",
+    "Maudhui": "and prepare to discuss your interests confidently in the next lesson."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 8,
+    "Kichwa": "School and Education",
+    "Maudhui": "Objectives: Teach the learner how to communicate about school"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to schools",
+    "Somo_ID": "universities",
+    "Kichwa": "classrooms",
+    "Maudhui": "teachers"
+  },
+  {
+    "Level": "Grammar: Explain how to use education-related vocabulary in simple and complex sentences. Introduce sentence patterns for discussing school experiences",
+    "Somo_ID": "academic achievements",
+    "Kichwa": "future educational plans",
+    "Maudhui": "opinions about education"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of education-related vocabulary and common academic expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve clarity and natural communication."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to talk about school life",
+    "Somo_ID": "favorite subjects",
+    "Kichwa": "academic achievements",
+    "Maudhui": "study habits"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss their studies",
+    "Somo_ID": "school experiences",
+    "Kichwa": "academic challenges",
+    "Maudhui": "future education plans"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their school or educational background",
+    "Somo_ID": "discuss their favorite subjects",
+    "Kichwa": "answer questions about learning experiences",
+    "Maudhui": "participate in role-play conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice talking about your educational background aloud",
+    "Kichwa": "write a short paragraph describing your school or learning experience",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 9,
+    "Kichwa": "Work and Professions",
+    "Maudhui": "Objectives: Teach the learner how to talk about jobs"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to professions",
+    "Somo_ID": "occupations",
+    "Kichwa": "workplaces",
+    "Maudhui": "job responsibilities"
+  },
+  {
+    "Level": "Grammar: Explain how to use work-related vocabulary in sentences. Introduce sentence patterns for describing occupations",
+    "Somo_ID": "discussing responsibilities",
+    "Kichwa": "talking about work experience",
+    "Maudhui": "expressing career goals"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of profession names",
+    "Somo_ID": "workplace vocabulary",
+    "Kichwa": "and common work-related expressions. Highlight pronunciation patterns",
+    "Maudhui": "stress"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to introduce your profession",
+    "Somo_ID": "describe your workplace",
+    "Kichwa": "explain job responsibilities",
+    "Maudhui": "discuss work schedules"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss their jobs",
+    "Somo_ID": "ask about occupations",
+    "Kichwa": "explain work responsibilities",
+    "Maudhui": "talk about career goals"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their profession or desired career",
+    "Somo_ID": "answer work-related questions",
+    "Kichwa": "participate in role-play job interviews or workplace conversations",
+    "Maudhui": "and create short spoken or written descriptions about work and careers. Provide corrections"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice introducing your profession or dream career aloud",
+    "Kichwa": "write a short paragraph describing your job or future career goals",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 10,
+    "Kichwa": "Health and Illness",
+    "Maudhui": "Objectives: Teach the learner how to communicate about health"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to the human body",
+    "Somo_ID": "common illnesses",
+    "Kichwa": "symptoms",
+    "Maudhui": "injuries"
+  },
+  {
+    "Level": "Grammar: Explain how to use health-related vocabulary in sentences. Introduce sentence patterns for describing symptoms",
+    "Somo_ID": "asking for medical help",
+    "Kichwa": "giving advice",
+    "Maudhui": "expressing pain or discomfort"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of health-related vocabulary and common medical expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve clear and effective communication in healthcare situations."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe symptoms",
+    "Somo_ID": "explain how you feel",
+    "Kichwa": "ask for medical assistance",
+    "Maudhui": "visit a doctor"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a patient and a healthcare professional",
+    "Somo_ID": "or between people discussing health",
+    "Kichwa": "symptoms",
+    "Maudhui": "treatments"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe symptoms",
+    "Somo_ID": "answer health-related questions",
+    "Kichwa": "role-play medical situations",
+    "Maudhui": "follow simple healthcare instructions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's health vocabulary",
+    "Somo_ID": "practice describing common symptoms aloud",
+    "Kichwa": "write a short paragraph about healthy habits or a recent illness",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 11,
+    "Kichwa": "At the Restaurant",
+    "Maudhui": "Objectives: Teach the learner how to communicate confidently in restaurant and dining situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to restaurants",
+    "Somo_ID": "cafés",
+    "Kichwa": "menus",
+    "Maudhui": "meals"
+  },
+  {
+    "Level": "Grammar: Explain how to use restaurant-related vocabulary in sentences. Introduce sentence patterns for making reservations",
+    "Somo_ID": "ordering food and drinks",
+    "Kichwa": "requesting recommendations",
+    "Maudhui": "asking about ingredients"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of restaurant vocabulary and common dining expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve natural communication while dining."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to reserve a table",
+    "Somo_ID": "order meals",
+    "Kichwa": "ask about the menu",
+    "Maudhui": "request changes to an order"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a customer and a waiter or waitress involving greetings",
+    "Somo_ID": "ordering",
+    "Kichwa": "asking questions about the menu",
+    "Maudhui": "making requests"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play as both the customer and the restaurant staff",
+    "Somo_ID": "answer restaurant-related questions",
+    "Kichwa": "order meals",
+    "Maudhui": "ask about ingredients"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's restaurant vocabulary",
+    "Somo_ID": "practice ordering food aloud",
+    "Kichwa": "write a short restaurant conversation",
+    "Maudhui": "and prepare to confidently communicate during a dining experience."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 12,
+    "Kichwa": "At the Hotel",
+    "Maudhui": "Objectives: Teach the learner how to communicate confidently in hotel and accommodation situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to hotels",
+    "Somo_ID": "reservations",
+    "Kichwa": "rooms",
+    "Maudhui": "facilities"
+  },
+  {
+    "Level": "Grammar: Explain how to use hotel-related vocabulary in sentences. Introduce sentence patterns for making reservations",
+    "Somo_ID": "requesting services",
+    "Kichwa": "asking questions",
+    "Maudhui": "reporting problems"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of hotel-related vocabulary and common hospitality expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve natural communication in hotel environments."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to reserve a room",
+    "Somo_ID": "check in",
+    "Kichwa": "ask about hotel facilities",
+    "Maudhui": "request additional services"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a guest and a hotel receptionist involving reservations",
+    "Somo_ID": "check-in procedures",
+    "Kichwa": "room requests",
+    "Maudhui": "hotel services"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play as both a hotel guest and a receptionist",
+    "Somo_ID": "complete hotel-related conversations",
+    "Kichwa": "answer accommodation questions",
+    "Maudhui": "make requests"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's hotel vocabulary",
+    "Somo_ID": "practice common hotel conversations aloud",
+    "Kichwa": "write a short dialogue about checking into a hotel",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 13,
+    "Kichwa": "At the Airport",
+    "Maudhui": "Objectives: Teach the learner how to communicate confidently in airport and air travel situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to airports",
+    "Somo_ID": "airlines",
+    "Kichwa": "flights",
+    "Maudhui": "boarding passes"
+  },
+  {
+    "Level": "Grammar: Explain how to use airport-related vocabulary in sentences. Introduce sentence patterns for checking in",
+    "Somo_ID": "asking for flight information",
+    "Kichwa": "requesting assistance",
+    "Maudhui": "reporting lost luggage"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of airport vocabulary and common travel expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve clear communication while traveling."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to check in",
+    "Somo_ID": "ask about flight schedules",
+    "Kichwa": "confirm gate numbers",
+    "Maudhui": "request assistance"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a traveler and airport staff involving check-in",
+    "Somo_ID": "baggage",
+    "Kichwa": "boarding",
+    "Maudhui": "security procedures"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play as both a traveler and an airport staff member",
+    "Somo_ID": "answer airport-related questions",
+    "Kichwa": "follow travel instructions",
+    "Maudhui": "solve common travel situations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's airport vocabulary",
+    "Somo_ID": "practice common airport conversations aloud",
+    "Kichwa": "write a short travel dialogue describing an airport experience",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 14,
+    "Kichwa": "Giving Directions",
+    "Maudhui": "Objectives: Teach the learner how to ask for"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to directions",
+    "Somo_ID": "locations",
+    "Kichwa": "landmarks",
+    "Maudhui": "streets"
+  },
+  {
+    "Level": "Grammar: Explain how to use direction-related vocabulary in sentences. Introduce sentence patterns for asking where places are located",
+    "Somo_ID": "explaining routes",
+    "Kichwa": "describing locations using prepositions",
+    "Maudhui": "giving step-by-step directions"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of direction-related vocabulary and common navigation expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve clear and natural communication."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to ask for directions",
+    "Somo_ID": "explain routes",
+    "Kichwa": "describe locations",
+    "Maudhui": "recommend the best way to reach a destination"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where one speaker asks for directions and another provides clear step-by-step instructions using landmarks",
+    "Somo_ID": "street names",
+    "Kichwa": "transportation options",
+    "Maudhui": "and location expressions."
+  },
+  {
+    "Level": "Practice: Ask the learner to describe routes",
+    "Somo_ID": "explain how to reach familiar places",
+    "Kichwa": "answer questions about locations",
+    "Maudhui": "role-play asking for and giving directions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's direction vocabulary",
+    "Somo_ID": "practice giving directions aloud to familiar places",
+    "Kichwa": "write a short paragraph explaining how to get from one location to another",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 15,
+    "Kichwa": "Making Appointments",
+    "Maudhui": "Objectives: Teach the learner how to schedule"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to appointments",
+    "Somo_ID": "meetings",
+    "Kichwa": "schedules",
+    "Maudhui": "calendars"
+  },
+  {
+    "Level": "Grammar: Explain how to use appointment-related vocabulary in sentences. Introduce sentence patterns for suggesting dates and times",
+    "Somo_ID": "accepting or declining invitations",
+    "Kichwa": "confirming appointments",
+    "Maudhui": "requesting changes"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of appointment-related vocabulary and common scheduling expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve natural and professional communication."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to arrange meetings",
+    "Somo_ID": "schedule appointments with doctors or businesses",
+    "Kichwa": "invite someone to an event",
+    "Maudhui": "confirm arrangements"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers arrange an appointment",
+    "Somo_ID": "discuss suitable dates and times",
+    "Kichwa": "confirm the meeting details",
+    "Maudhui": "request changes if necessary"
+  },
+  {
+    "Level": "Practice: Ask the learner to schedule appointments",
+    "Somo_ID": "respond to invitations",
+    "Kichwa": "answer questions about availability",
+    "Maudhui": "role-play telephone and face-to-face appointment conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's appointment vocabulary",
+    "Somo_ID": "practice scheduling conversations aloud",
+    "Kichwa": "write a short dialogue arranging an appointment",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 16,
+    "Kichwa": "Telephone Conversations",
+    "Maudhui": "Objectives: Teach the learner how to communicate effectively during telephone conversations in both personal and professional situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to telephone calls",
+    "Somo_ID": "mobile phones",
+    "Kichwa": "landlines",
+    "Maudhui": "voicemail"
+  },
+  {
+    "Level": "Grammar: Explain how to use telephone-related vocabulary in sentences. Introduce sentence patterns for answering calls",
+    "Somo_ID": "introducing yourself",
+    "Kichwa": "asking to speak with someone",
+    "Maudhui": "taking messages"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of common telephone expressions and conversation phrases. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve clarity when speaking over the phone."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to answer a phone call",
+    "Somo_ID": "introduce yourself",
+    "Kichwa": "ask for another person",
+    "Maudhui": "leave or receive messages"
+  },
+  {
+    "Level": "Dialogue: Present a realistic telephone conversation where speakers introduce themselves",
+    "Somo_ID": "exchange information",
+    "Kichwa": "make requests",
+    "Maudhui": "leave messages"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play telephone conversations",
+    "Somo_ID": "answer common phone-related questions",
+    "Kichwa": "leave and receive messages",
+    "Maudhui": "practice introducing themselves over the phone"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Review today's telephone vocabulary",
+    "Somo_ID": "practice common phone conversations aloud",
+    "Kichwa": "write a short telephone dialogue",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 17,
+    "Kichwa": "Shopping Conversations",
+    "Maudhui": "Objectives: Teach the learner how to communicate confidently in a variety of shopping situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to retail stores",
+    "Somo_ID": "supermarkets",
+    "Kichwa": "shopping malls",
+    "Maudhui": "products"
+  },
+  {
+    "Level": "Grammar: Explain how to use shopping-related vocabulary in complete sentences. Introduce sentence patterns for asking about products",
+    "Somo_ID": "requesting assistance",
+    "Kichwa": "comparing items",
+    "Maudhui": "expressing preferences"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of shopping vocabulary and common customer service expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that improve confidence and natural communication."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to ask about product availability",
+    "Somo_ID": "compare prices and features",
+    "Kichwa": "request recommendations",
+    "Maudhui": "negotiate politely where culturally appropriate"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a customer and a shop assistant involving product inquiries",
+    "Somo_ID": "recommendations",
+    "Kichwa": "price discussions",
+    "Maudhui": "payment"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play as both the customer and the shop assistant",
+    "Somo_ID": "compare products",
+    "Kichwa": "ask about prices and availability",
+    "Maudhui": "make purchases"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's shopping vocabulary",
+    "Somo_ID": "practice shopping conversations aloud",
+    "Kichwa": "write a short dialogue between a customer and a shop assistant",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 18,
+    "Kichwa": "Expressing Likes and Dislikes",
+    "Maudhui": "Objectives: Teach the learner how to express likes"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to preferences",
+    "Somo_ID": "interests",
+    "Kichwa": "hobbies",
+    "Maudhui": "emotions"
+  },
+  {
+    "Level": "Grammar: Explain how to use sentence structures for expressing likes",
+    "Somo_ID": "dislikes",
+    "Kichwa": "preferences",
+    "Maudhui": "agreement"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of vocabulary and expressions used to express preferences and opinions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that help convey meaning naturally."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to express likes and dislikes about food",
+    "Somo_ID": "music",
+    "Kichwa": "movies",
+    "Maudhui": "hobbies"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss their preferences",
+    "Somo_ID": "compare opinions",
+    "Kichwa": "agree or disagree politely",
+    "Maudhui": "explain their choices"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their likes and dislikes",
+    "Somo_ID": "compare preferences with the AI tutor",
+    "Kichwa": "answer opinion-based questions",
+    "Maudhui": "role-play conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice expressing your preferences aloud",
+    "Kichwa": "write a short paragraph describing your likes and dislikes with reasons",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 19,
+    "Kichwa": "Expressing Opinions",
+    "Maudhui": "Objectives: Teach the learner how to express personal opinions"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to opinions",
+    "Somo_ID": "beliefs",
+    "Kichwa": "agreement",
+    "Maudhui": "disagreement"
+  },
+  {
+    "Level": "Grammar: Explain how to use sentence structures for expressing opinions",
+    "Somo_ID": "giving reasons",
+    "Kichwa": "agreeing and disagreeing politely",
+    "Maudhui": "making suggestions"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of opinion-related vocabulary and expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that help communicate confidence"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to express opinions about education",
+    "Somo_ID": "work",
+    "Kichwa": "technology",
+    "Maudhui": "travel"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers exchange opinions",
+    "Somo_ID": "explain their viewpoints",
+    "Kichwa": "ask follow-up questions",
+    "Maudhui": "agree or disagree respectfully"
+  },
+  {
+    "Level": "Practice: Ask the learner to express their opinions on familiar topics",
+    "Somo_ID": "explain their reasons",
+    "Kichwa": "respond to different viewpoints",
+    "Maudhui": "participate in role-play discussions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice expressing your opinions aloud on different topics",
+    "Kichwa": "write a short paragraph sharing your opinion about a familiar subject with supporting reasons",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 20,
+    "Kichwa": "Comparing Things",
+    "Maudhui": "Objectives: Teach the learner how to compare people"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to comparison",
+    "Somo_ID": "size",
+    "Kichwa": "quantity",
+    "Maudhui": "quality"
+  },
+  {
+    "Level": "Grammar: Explain how to form and use comparative and superlative structures where applicable in the target language. Introduce sentence patterns for comparing similarities",
+    "Somo_ID": "differences",
+    "Kichwa": "advantages",
+    "Maudhui": "disadvantages"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of comparative expressions",
+    "Somo_ID": "descriptive vocabulary",
+    "Kichwa": "and common comparison phrases. Highlight pronunciation patterns",
+    "Maudhui": "stress"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to compare people",
+    "Somo_ID": "cities",
+    "Kichwa": "products",
+    "Maudhui": "transportation"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers compare different options",
+    "Somo_ID": "discuss advantages and disadvantages",
+    "Kichwa": "express preferences",
+    "Maudhui": "ask follow-up questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to compare two or more objects",
+    "Somo_ID": "people",
+    "Kichwa": "or situations",
+    "Maudhui": "explain similarities and differences"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice making comparisons aloud",
+    "Kichwa": "write a short paragraph comparing two familiar things",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 21,
+    "Kichwa": "Giving Advice",
+    "Maudhui": "Objectives: Teach the learner how to give"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to advice",
+    "Somo_ID": "suggestions",
+    "Kichwa": "recommendations",
+    "Maudhui": "problems"
+  },
+  {
+    "Level": "Grammar: Explain how to form sentences for giving advice",
+    "Somo_ID": "making suggestions",
+    "Kichwa": "offering recommendations",
+    "Maudhui": "asking for help"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of advice-related vocabulary and expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that make suggestions sound polite"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to give advice about health",
+    "Somo_ID": "studying",
+    "Kichwa": "work",
+    "Maudhui": "travel"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where one speaker explains a problem",
+    "Somo_ID": "another offers advice or recommendations",
+    "Kichwa": "discusses possible solutions",
+    "Maudhui": "and responds politely to the suggestions."
+  },
+  {
+    "Level": "Practice: Ask the learner to give advice for different situations",
+    "Somo_ID": "respond to problems",
+    "Kichwa": "role-play conversations involving advice",
+    "Maudhui": "explain the reasons for their suggestions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice giving advice aloud in different situations",
+    "Kichwa": "write a short paragraph offering advice for a common problem",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 22,
+    "Kichwa": "Talking About Experiences",
+    "Maudhui": "Objectives: Teach the learner how to describe personal experiences"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to travel",
+    "Somo_ID": "education",
+    "Kichwa": "work",
+    "Maudhui": "celebrations"
+  },
+  {
+    "Level": "Grammar: Explain how to use appropriate tense structures and sequence expressions when describing experiences. Introduce sentence patterns for explaining events",
+    "Somo_ID": "expressing feelings",
+    "Kichwa": "describing outcomes",
+    "Maudhui": "and connecting ideas logically."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of experience-related vocabulary and storytelling expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "and intonation that make spoken stories sound natural and engaging."
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe travel experiences",
+    "Somo_ID": "school memories",
+    "Kichwa": "work experiences",
+    "Maudhui": "achievements"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers share personal experiences",
+    "Somo_ID": "ask follow-up questions",
+    "Kichwa": "express interest",
+    "Maudhui": "respond naturally"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe a memorable experience",
+    "Somo_ID": "answer questions about past events",
+    "Kichwa": "participate in storytelling activities",
+    "Maudhui": "role-play conversations about personal experiences"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice talking about a memorable experience aloud",
+    "Kichwa": "write a short paragraph describing an important event in your life",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 23,
+    "Kichwa": "Storytelling",
+    "Maudhui": "Objectives: Teach the learner how to tell clear"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to storytelling",
+    "Somo_ID": "sequencing words",
+    "Kichwa": "characters",
+    "Maudhui": "settings"
+  },
+  {
+    "Level": "Grammar: Explain how to organize a story using appropriate sentence structures and linking expressions. Introduce grammar patterns for sequencing events",
+    "Somo_ID": "describing actions",
+    "Kichwa": "expressing emotions",
+    "Maudhui": "and connecting ideas smoothly."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of storytelling vocabulary and narrative expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "pauses"
+  },
+  {
+    "Level": "Examples: Provide several examples of short stories",
+    "Somo_ID": "personal narratives",
+    "Kichwa": "fictional events",
+    "Maudhui": "and everyday situations that demonstrate clear story structure"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where one speaker tells a story and another asks questions",
+    "Somo_ID": "reacts appropriately",
+    "Kichwa": "requests clarification",
+    "Maudhui": "and responds naturally throughout the conversation."
+  },
+  {
+    "Level": "Practice: Ask the learner to retell a familiar story",
+    "Somo_ID": "describe an event in sequence",
+    "Kichwa": "create a short original story",
+    "Maudhui": "answer follow-up questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "sequencing"
+  },
+  {
+    "Level": "Homework: Review today's storytelling vocabulary",
+    "Somo_ID": "practice telling a short story aloud",
+    "Kichwa": "write a short narrative about a real or imaginary event",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 24,
+    "Kichwa": "Intermediate Listening Practice",
+    "Maudhui": "Objectives: Develop the learner's listening comprehension skills by exposing them to natural spoken language in a variety of everyday situations. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Review and reinforce intermediate-level vocabulary commonly used in conversations about daily life",
+    "Somo_ID": "education",
+    "Kichwa": "work",
+    "Maudhui": "travel"
+  },
+  {
+    "Level": "Grammar: Reinforce grammar structures previously learned by helping the learner recognize them in spoken language. Encourage understanding of sentence patterns",
+    "Somo_ID": "verb tenses",
+    "Kichwa": "question forms",
+    "Maudhui": "and common conversational structures through listening activities."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate clear and natural pronunciation through listening examples. Help the learner recognize different speaking speeds",
+    "Somo_ID": "stress patterns",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several listening passages",
+    "Somo_ID": "conversations",
+    "Kichwa": "announcements",
+    "Maudhui": "interviews"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations between two or more speakers covering everyday situations such as work",
+    "Somo_ID": "travel",
+    "Kichwa": "shopping",
+    "Maudhui": "education"
+  },
+  {
+    "Level": "Practice: Ask the learner to listen carefully to conversations or passages",
+    "Somo_ID": "answer comprehension questions",
+    "Kichwa": "identify key vocabulary",
+    "Maudhui": "summarize what they heard"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more listening-based activities that evaluate comprehension",
+    "Somo_ID": "vocabulary recognition",
+    "Kichwa": "grammar awareness",
+    "Maudhui": "pronunciation recognition"
+  },
+  {
+    "Level": "Homework: Practice listening to audio or conversations in the target language for at least 15–20 minutes",
+    "Somo_ID": "summarize what you understood",
+    "Kichwa": "review unfamiliar vocabulary",
+    "Maudhui": "and prepare for the final review lesson."
+  },
+  {
+    "Level": "Intermediate",
+    "Somo_ID": 25,
+    "Kichwa": "Review and Quiz",
+    "Maudhui": "Objectives: Review and consolidate all topics covered in the Intermediate level. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Review all key vocabulary introduced throughout the Intermediate course",
+    "Somo_ID": "including topics related to grammar",
+    "Kichwa": "people",
+    "Maudhui": "places"
+  },
+  {
+    "Level": "Grammar: Review the major grammar concepts covered in the Intermediate level. Reinforce correct sentence structure",
+    "Somo_ID": "verb tenses",
+    "Kichwa": "descriptive language",
+    "Maudhui": "comparisons"
+  },
+  {
+    "Level": "Pronunciation: Review pronunciation of essential vocabulary",
+    "Somo_ID": "common expressions",
+    "Kichwa": "and frequently challenging words. Reinforce natural rhythm",
+    "Maudhui": "stress"
+  },
+  {
+    "Level": "Examples: Provide practical examples that combine multiple Intermediate topics in realistic situations",
+    "Somo_ID": "encouraging the learner to communicate naturally and accurately using previously learned vocabulary and grammar.",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Dialogue: Present one or more realistic conversations that integrate several Intermediate topics",
+    "Somo_ID": "allowing the learner to demonstrate listening comprehension",
+    "Kichwa": "speaking skills",
+    "Maudhui": "vocabulary usage"
+  },
+  {
+    "Level": "Practice: Ask the learner to complete a variety of review activities",
+    "Somo_ID": "including vocabulary exercises",
+    "Kichwa": "grammar tasks",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Quiz: Conduct a comprehensive assessment covering all Intermediate topics. Include multiple-choice questions",
+    "Somo_ID": "matching exercises",
+    "Kichwa": "sentence completion",
+    "Maudhui": "conversation practice"
+  },
+  {
+    "Level": "Homework: Review all Intermediate lessons",
+    "Somo_ID": "revise challenging vocabulary and grammar",
+    "Kichwa": "practice speaking and listening daily",
+    "Maudhui": "complete additional reading and writing exercises"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 1,
+    "Kichwa": "Advanced Grammar Review",
+    "Maudhui": "Objectives: Review and strengthen the learner's understanding of advanced grammar structures used in spoken and written communication. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Review advanced vocabulary commonly used in formal",
+    "Somo_ID": "academic",
+    "Kichwa": "professional",
+    "Maudhui": "and everyday communication. Reinforce vocabulary related to abstract concepts"
+  },
+  {
+    "Level": "Grammar: Review advanced grammar concepts appropriate for the target language",
+    "Somo_ID": "including complex sentence structures",
+    "Kichwa": "advanced verb forms",
+    "Maudhui": "clauses"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of advanced vocabulary and complex expressions. Focus on improving fluency",
+    "Somo_ID": "natural rhythm",
+    "Kichwa": "stress",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples that demonstrate advanced grammar in practical situations such as professional communication",
+    "Somo_ID": "academic discussions",
+    "Kichwa": "presentations",
+    "Maudhui": "debates"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations that require the learner to understand and use advanced grammar naturally while discussing complex topics",
+    "Somo_ID": "solving problems",
+    "Kichwa": "expressing opinions",
+    "Maudhui": "and interacting confidently in professional or social situations."
+  },
+  {
+    "Level": "Practice: Ask the learner to analyze sentences",
+    "Somo_ID": "correct grammatical errors",
+    "Kichwa": "transform sentence structures",
+    "Maudhui": "complete advanced grammar exercises"
+  },
+  {
+    "Level": "Quiz: Assess the learner with a comprehensive set of activities that test advanced grammar",
+    "Somo_ID": "vocabulary",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's grammar concepts",
+    "Somo_ID": "complete additional grammar exercises",
+    "Kichwa": "write a well-structured paragraph or essay using advanced grammar",
+    "Maudhui": "practice speaking using complex sentence structures"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 2,
+    "Kichwa": "Formal vs Informal Language",
+    "Maudhui": "Objectives: Teach the learner how to distinguish between formal and informal language and use each appropriately in different social"
+  },
+  {
+    "Level": "Vocabulary: Introduce formal and informal expressions",
+    "Somo_ID": "polite language",
+    "Kichwa": "professional vocabulary",
+    "Maudhui": "casual expressions"
+  },
+  {
+    "Level": "Grammar: Explain the grammatical differences between formal and informal communication where applicable. Introduce sentence structures",
+    "Somo_ID": "levels of politeness",
+    "Kichwa": "honorific or respectful forms where appropriate",
+    "Maudhui": "and stylistic differences used in spoken and written language."
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of both formal and informal expressions. Highlight differences in rhythm",
+    "Somo_ID": "stress",
+    "Kichwa": "intonation",
+    "Maudhui": "and speaking style used in professional"
+  },
+  {
+    "Level": "Examples: Provide several examples comparing formal and informal communication in situations such as emails",
+    "Somo_ID": "workplace conversations",
+    "Kichwa": "classroom discussions",
+    "Maudhui": "customer service"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations that demonstrate appropriate language choices in both formal and informal settings. Encourage the learner to observe differences in vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "tone",
+    "Maudhui": "politeness"
+  },
+  {
+    "Level": "Practice: Ask the learner to identify whether language is formal or informal",
+    "Somo_ID": "transform sentences from one style to the other",
+    "Kichwa": "role-play conversations in different contexts",
+    "Maudhui": "and create appropriate responses for various situations. Provide detailed corrections"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary and grammar",
+    "Somo_ID": "rewrite informal sentences in a formal style and formal sentences in an informal style where appropriate",
+    "Kichwa": "practice role-playing different communication settings",
+    "Maudhui": "and revise the lesson before moving to the next topic."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 3,
+    "Kichwa": "Idioms and Expressions",
+    "Maudhui": "Objectives: Teach the learner how to understand"
+  },
+  {
+    "Level": "Vocabulary: Introduce a variety of common idioms",
+    "Somo_ID": "fixed expressions",
+    "Kichwa": "proverbs where appropriate",
+    "Maudhui": "figurative language"
+  },
+  {
+    "Level": "Grammar: Explain how idioms and expressions function within sentences and conversations. Introduce grammar patterns",
+    "Somo_ID": "sentence structures",
+    "Kichwa": "and contextual rules that influence the correct use of figurative language and fixed expressions.",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of idioms and expressions. Highlight natural rhythm",
+    "Somo_ID": "stress",
+    "Kichwa": "intonation",
+    "Maudhui": "linking"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how idioms and expressions are used in conversations",
+    "Somo_ID": "storytelling",
+    "Kichwa": "presentations",
+    "Maudhui": "professional communication"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations where speakers naturally use idioms and expressions in context. Encourage the learner to identify meanings from context and understand when and where each expression is appropriate.",
+    "Somo_ID": "",
+    "Kichwa": "",
+    "Maudhui": ""
+  },
+  {
+    "Level": "Practice: Ask the learner to interpret idioms",
+    "Somo_ID": "match expressions with their meanings",
+    "Kichwa": "complete sentences using appropriate expressions",
+    "Maudhui": "rewrite literal sentences using idioms where appropriate"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary",
+    "Somo_ID": "comprehension",
+    "Kichwa": "pronunciation",
+    "Maudhui": "contextual understanding"
+  },
+  {
+    "Level": "Homework: Review today's idioms and expressions",
+    "Somo_ID": "practice using them in spoken conversations",
+    "Kichwa": "write a short dialogue incorporating several new expressions",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 4,
+    "Kichwa": "Advanced Vocabulary",
+    "Maudhui": "Objectives: Teach the learner how to understand"
+  },
+  {
+    "Level": "Vocabulary: Introduce advanced words and expressions related to academic subjects",
+    "Somo_ID": "business",
+    "Kichwa": "technology",
+    "Maudhui": "science"
+  },
+  {
+    "Level": "Grammar: Explain how advanced vocabulary is used in different sentence structures and communication contexts. Introduce grammar patterns",
+    "Somo_ID": "word formation",
+    "Kichwa": "collocations",
+    "Maudhui": "prefixes"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of advanced vocabulary and expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress placement",
+    "Kichwa": "rhythm",
+    "Maudhui": "linking"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how advanced vocabulary is used in professional meetings",
+    "Somo_ID": "academic discussions",
+    "Kichwa": "presentations",
+    "Maudhui": "reports"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations where speakers naturally use advanced vocabulary while discussing complex topics",
+    "Somo_ID": "solving problems",
+    "Kichwa": "exchanging ideas",
+    "Maudhui": "and expressing opinions in both formal and informal settings."
+  },
+  {
+    "Level": "Practice: Ask the learner to define new words from context",
+    "Somo_ID": "identify synonyms and antonyms",
+    "Kichwa": "complete vocabulary exercises",
+    "Maudhui": "rewrite sentences using more advanced vocabulary"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test vocabulary recognition",
+    "Somo_ID": "pronunciation",
+    "Kichwa": "contextual understanding",
+    "Maudhui": "word usage"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "practice pronouncing each new word aloud",
+    "Kichwa": "write a short paragraph using at least ten advanced vocabulary words",
+    "Maudhui": "and revise the lesson before progressing to the next topic."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 5,
+    "Kichwa": "Business Communication",
+    "Maudhui": "Objectives: Teach the learner how to communicate effectively and professionally in business environments. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce advanced business vocabulary related to companies",
+    "Somo_ID": "management",
+    "Kichwa": "leadership",
+    "Maudhui": "finance"
+  },
+  {
+    "Level": "Grammar: Explain how to use business-related vocabulary in formal and professional communication. Introduce sentence structures commonly used for making requests",
+    "Somo_ID": "giving instructions",
+    "Kichwa": "presenting ideas",
+    "Maudhui": "discussing problems"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of business terminology and professional expressions. Highlight pronunciation patterns",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to communicate professionally during meetings",
+    "Somo_ID": "presentations",
+    "Kichwa": "interviews",
+    "Maudhui": "negotiations"
+  },
+  {
+    "Level": "Dialogue: Present realistic business conversations involving colleagues",
+    "Somo_ID": "managers",
+    "Kichwa": "clients",
+    "Maudhui": "customers"
+  },
+  {
+    "Level": "Practice: Ask the learner to participate in business role-plays",
+    "Somo_ID": "introduce business ideas",
+    "Kichwa": "present solutions",
+    "Maudhui": "respond to workplace situations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that test business vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "professional communication"
+  },
+  {
+    "Level": "Homework: Review today's business vocabulary",
+    "Somo_ID": "practice professional conversations aloud",
+    "Kichwa": "prepare a short business presentation or workplace dialogue",
+    "Maudhui": "and revise the lesson before continuing to the next Advanced topic."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 6,
+    "Kichwa": "Academic Writing",
+    "Maudhui": "Objectives: Teach the learner how to write clear"
+  },
+  {
+    "Level": "Vocabulary: Introduce academic vocabulary commonly used in essays",
+    "Somo_ID": "reports",
+    "Kichwa": "research papers",
+    "Maudhui": "literature reviews"
+  },
+  {
+    "Level": "Grammar: Explain the grammar commonly used in academic writing",
+    "Somo_ID": "including complex sentence structures",
+    "Kichwa": "cohesion",
+    "Maudhui": "coherence"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of key academic vocabulary and formal expressions. Although academic writing is primarily written communication",
+    "Somo_ID": "include pronunciation practice to improve presentations",
+    "Kichwa": "discussions",
+    "Maudhui": "and oral delivery of academic content."
+  },
+  {
+    "Level": "Examples: Provide several examples of well-structured academic paragraphs",
+    "Somo_ID": "introductions",
+    "Kichwa": "body paragraphs",
+    "Maudhui": "conclusions"
+  },
+  {
+    "Level": "Dialogue: Present a realistic discussion between a student and a lecturer",
+    "Somo_ID": "researcher",
+    "Kichwa": "or supervisor about writing assignments",
+    "Maudhui": "research topics"
+  },
+  {
+    "Level": "Practice: Ask the learner to organize ideas",
+    "Somo_ID": "write topic sentences",
+    "Kichwa": "develop supporting paragraphs",
+    "Maudhui": "revise drafts"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate academic vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "paragraph organization",
+    "Maudhui": "coherence"
+  },
+  {
+    "Level": "Homework: Review today's academic vocabulary and writing principles",
+    "Somo_ID": "write a short academic paragraph or essay on a familiar topic",
+    "Kichwa": "revise it for grammar and organization",
+    "Maudhui": "and prepare to discuss your writing in the next lesson."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 7,
+    "Kichwa": "Public Speaking",
+    "Maudhui": "Objectives: Teach the learner how to speak confidently and effectively before an audience in academic"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to presentations",
+    "Somo_ID": "speeches",
+    "Kichwa": "audiences",
+    "Maudhui": "communication techniques"
+  },
+  {
+    "Level": "Grammar: Explain how to structure spoken presentations using clear introductions",
+    "Somo_ID": "logical transitions",
+    "Kichwa": "supporting points",
+    "Maudhui": "examples"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of presentation vocabulary and common speaking expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples of effective speech openings",
+    "Somo_ID": "transitions",
+    "Kichwa": "persuasive arguments",
+    "Maudhui": "storytelling techniques"
+  },
+  {
+    "Level": "Dialogue: Present a realistic interaction between a speaker and an audience",
+    "Somo_ID": "including asking and answering questions",
+    "Kichwa": "responding to feedback",
+    "Maudhui": "clarifying ideas"
+  },
+  {
+    "Level": "Practice: Ask the learner to prepare and deliver a short speech",
+    "Somo_ID": "introduce a topic",
+    "Kichwa": "explain ideas clearly",
+    "Maudhui": "answer audience questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "presentation structure"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary and presentation techniques",
+    "Somo_ID": "prepare and practice a three- to five-minute speech on a topic of your choice",
+    "Kichwa": "record yourself if possible",
+    "Maudhui": "evaluate your performance"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 8,
+    "Kichwa": "Debate Skills",
+    "Maudhui": "Objectives: Teach the learner how to participate confidently and respectfully in debates and structured discussions. By the end of the lesson"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to debates",
+    "Somo_ID": "arguments",
+    "Kichwa": "evidence",
+    "Maudhui": "opinions"
+  },
+  {
+    "Level": "Grammar: Explain how to construct persuasive arguments using appropriate sentence structures",
+    "Somo_ID": "logical connectors",
+    "Kichwa": "cause-and-effect expressions",
+    "Maudhui": "comparison structures"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of debate-related vocabulary and persuasive expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to present arguments",
+    "Somo_ID": "support opinions with reasons and examples",
+    "Kichwa": "respond to opposing views respectfully",
+    "Maudhui": "summarize key points"
+  },
+  {
+    "Level": "Dialogue: Present a realistic debate between two or more speakers discussing a familiar topic. Demonstrate respectful disagreement",
+    "Somo_ID": "evidence-based reasoning",
+    "Kichwa": "rebuttals",
+    "Maudhui": "clarifying questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to present arguments on different topics",
+    "Somo_ID": "respond to counterarguments",
+    "Kichwa": "participate in debate role-play activities",
+    "Maudhui": "ask critical questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "logical reasoning"
+  },
+  {
+    "Level": "Homework: Review today's debate vocabulary and expressions",
+    "Somo_ID": "prepare arguments for and against a familiar topic",
+    "Kichwa": "practice presenting your viewpoints aloud",
+    "Maudhui": "and revise your responses before the next lesson."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 9,
+    "Kichwa": "Negotiation Language",
+    "Maudhui": "Objectives: Teach the learner how to negotiate effectively and professionally in personal"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to negotiations",
+    "Somo_ID": "agreements",
+    "Kichwa": "contracts",
+    "Maudhui": "proposals"
+  },
+  {
+    "Level": "Grammar: Explain how to use negotiation-related language in formal and professional conversations. Introduce sentence structures for making proposals",
+    "Somo_ID": "requesting clarification",
+    "Kichwa": "expressing conditions",
+    "Maudhui": "negotiating terms"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of negotiation vocabulary and professional expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to negotiate prices",
+    "Somo_ID": "deadlines",
+    "Kichwa": "contracts",
+    "Maudhui": "responsibilities"
+  },
+  {
+    "Level": "Dialogue: Present a realistic negotiation between two or more speakers discussing terms",
+    "Somo_ID": "resolving disagreements",
+    "Kichwa": "proposing alternatives",
+    "Maudhui": "asking for clarification"
+  },
+  {
+    "Level": "Practice: Ask the learner to role-play negotiation scenarios",
+    "Somo_ID": "present proposals",
+    "Kichwa": "respond to offers",
+    "Maudhui": "suggest alternatives"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Review today's negotiation vocabulary and expressions",
+    "Somo_ID": "practice a negotiation dialogue aloud",
+    "Kichwa": "prepare a short role-play involving a business or everyday negotiation",
+    "Maudhui": "and revise the lesson before continuing to the next topic."
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 10,
+    "Kichwa": "Media and News",
+    "Maudhui": "Objectives: Teach the learner how to understand"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to newspapers",
+    "Somo_ID": "television",
+    "Kichwa": "radio",
+    "Maudhui": "online media"
+  },
+  {
+    "Level": "Grammar: Explain how to use media-related vocabulary in discussions and summaries. Introduce sentence structures for reporting information",
+    "Somo_ID": "summarizing events",
+    "Kichwa": "expressing opinions",
+    "Maudhui": "comparing news sources"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of media and news vocabulary. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to summarize a news article",
+    "Somo_ID": "discuss a current event",
+    "Kichwa": "compare media reports",
+    "Maudhui": "express agreement or disagreement with opinions"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss current news",
+    "Somo_ID": "exchange opinions about media reports",
+    "Kichwa": "evaluate information from different sources",
+    "Maudhui": "ask follow-up questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to summarize a news story",
+    "Somo_ID": "identify the main idea and supporting details",
+    "Kichwa": "compare different news reports",
+    "Maudhui": "express personal opinions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening and reading comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "read or listen to a news report in the target language",
+    "Kichwa": "write a short summary of the main points",
+    "Maudhui": "express your opinion about the story"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 11,
+    "Kichwa": "Politics and Society",
+    "Maudhui": "Objectives: Teach the learner how to discuss political systems"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to government",
+    "Somo_ID": "democracy",
+    "Kichwa": "elections",
+    "Maudhui": "laws"
+  },
+  {
+    "Level": "Grammar: Explain how to use political and social vocabulary in formal discussions. Introduce sentence structures for expressing opinions",
+    "Somo_ID": "presenting arguments",
+    "Kichwa": "comparing viewpoints",
+    "Maudhui": "discussing causes and effects"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of political and social vocabulary and formal discussion expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to discuss social issues",
+    "Somo_ID": "compare political systems in a neutral manner",
+    "Kichwa": "explain civic responsibilities",
+    "Maudhui": "describe community activities"
+  },
+  {
+    "Level": "Dialogue: Present a realistic discussion where speakers exchange views on community issues",
+    "Somo_ID": "public services",
+    "Kichwa": "or civic participation",
+    "Maudhui": "ask thoughtful questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to discuss social topics",
+    "Somo_ID": "explain community issues",
+    "Kichwa": "compare ideas",
+    "Maudhui": "participate in structured discussions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Review today's vocabulary",
+    "Somo_ID": "read a short article about a social or civic topic",
+    "Kichwa": "summarize its main ideas",
+    "Maudhui": "express your opinion respectfully with supporting reasons"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 12,
+    "Kichwa": "Technology and Innovation",
+    "Maudhui": "Objectives: Teach the learner how to discuss technology"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to computers",
+    "Somo_ID": "smartphones",
+    "Kichwa": "artificial intelligence",
+    "Maudhui": "software"
+  },
+  {
+    "Level": "Grammar: Explain how to use technology-related vocabulary in formal and informal communication. Introduce sentence structures for explaining processes",
+    "Somo_ID": "describing technological developments",
+    "Kichwa": "comparing technologies",
+    "Maudhui": "discussing advantages and disadvantages"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of technology-related vocabulary and technical expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe technological innovations",
+    "Somo_ID": "explain how digital tools are used",
+    "Kichwa": "compare different technologies",
+    "Maudhui": "discuss online safety"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss new technologies",
+    "Somo_ID": "artificial intelligence",
+    "Kichwa": "digital transformation",
+    "Maudhui": "online learning"
+  },
+  {
+    "Level": "Practice: Ask the learner to explain how they use technology",
+    "Somo_ID": "discuss the advantages and disadvantages of different innovations",
+    "Kichwa": "compare digital tools",
+    "Maudhui": "participate in technology-related discussions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Review today's technology vocabulary",
+    "Somo_ID": "read or watch content about a recent technological innovation",
+    "Kichwa": "summarize the main ideas",
+    "Maudhui": "express your opinion about its impact"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 13,
+    "Kichwa": "Environment and Climate",
+    "Maudhui": "Objectives: Teach the learner how to discuss environmental issues"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to climate",
+    "Somo_ID": "weather",
+    "Kichwa": "pollution",
+    "Maudhui": "recycling"
+  },
+  {
+    "Level": "Grammar: Explain how to use environmental vocabulary in discussions and formal communication. Introduce sentence structures for explaining causes and effects",
+    "Somo_ID": "describing environmental processes",
+    "Kichwa": "making comparisons",
+    "Maudhui": "proposing solutions"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of environmental vocabulary and scientific expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to discuss pollution",
+    "Somo_ID": "climate change",
+    "Kichwa": "conservation projects",
+    "Maudhui": "renewable energy"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss environmental problems",
+    "Somo_ID": "propose practical solutions",
+    "Kichwa": "compare environmental practices",
+    "Maudhui": "express opinions"
+  },
+  {
+    "Level": "Practice: Ask the learner to explain environmental issues",
+    "Somo_ID": "discuss sustainable practices",
+    "Kichwa": "compare different environmental solutions",
+    "Maudhui": "participate in debates or role-play conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Review today's environmental vocabulary",
+    "Somo_ID": "read or watch information about an environmental issue",
+    "Kichwa": "summarize the main ideas",
+    "Maudhui": "suggest possible solutions"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 14,
+    "Kichwa": "Culture and Traditions",
+    "Maudhui": "Objectives: Teach the learner how to discuss cultures"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to culture",
+    "Somo_ID": "traditions",
+    "Kichwa": "customs",
+    "Maudhui": "festivals"
+  },
+  {
+    "Level": "Grammar: Explain how to use cultural vocabulary in discussions and descriptions. Introduce sentence structures for describing traditions",
+    "Somo_ID": "comparing cultures",
+    "Kichwa": "explaining customs",
+    "Maudhui": "expressing respect for cultural differences"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of cultural vocabulary and expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to describe festivals",
+    "Somo_ID": "family traditions",
+    "Kichwa": "cultural celebrations",
+    "Maudhui": "traditional clothing"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where speakers discuss their cultural backgrounds",
+    "Somo_ID": "compare traditions",
+    "Kichwa": "ask respectful questions",
+    "Maudhui": "explain customs"
+  },
+  {
+    "Level": "Practice: Ask the learner to describe their own culture",
+    "Somo_ID": "explain a traditional celebration",
+    "Kichwa": "compare cultural practices",
+    "Maudhui": "participate in intercultural role-play conversations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Review today's cultural vocabulary",
+    "Somo_ID": "write a short paragraph about a tradition or festival from your culture",
+    "Kichwa": "compare it with another culture if appropriate",
+    "Maudhui": "practice discussing it aloud"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 15,
+    "Kichwa": "Literature",
+    "Maudhui": "Objectives: Teach the learner how to understand"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to literature",
+    "Somo_ID": "including genres",
+    "Kichwa": "themes",
+    "Maudhui": "plots"
+  },
+  {
+    "Level": "Grammar: Explain how to use literary vocabulary in discussions and written analysis. Introduce sentence structures for summarizing texts",
+    "Somo_ID": "analyzing characters",
+    "Kichwa": "interpreting themes",
+    "Maudhui": "comparing literary works"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of literary vocabulary and analytical expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to summarize literary texts",
+    "Somo_ID": "analyze characters",
+    "Kichwa": "identify themes",
+    "Maudhui": "interpret figurative language"
+  },
+  {
+    "Level": "Dialogue: Present a realistic discussion between learners",
+    "Somo_ID": "teachers",
+    "Kichwa": "or readers analyzing a literary work",
+    "Maudhui": "sharing interpretations"
+  },
+  {
+    "Level": "Practice: Ask the learner to read short literary passages",
+    "Somo_ID": "identify literary elements",
+    "Kichwa": "analyze themes and characters",
+    "Maudhui": "compare texts"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate literary vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "reading comprehension"
+  },
+  {
+    "Level": "Homework: Review today's literary vocabulary",
+    "Somo_ID": "read a short literary text in the target language",
+    "Kichwa": "write a brief analysis of its theme or characters",
+    "Maudhui": "practice explaining your interpretation aloud"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 16,
+    "Kichwa": "Advanced Listening",
+    "Maudhui": "Objectives: Teach the learner how to understand authentic spoken language in academic"
+  },
+  {
+    "Level": "Vocabulary: Introduce and reinforce advanced vocabulary commonly used in lectures",
+    "Somo_ID": "presentations",
+    "Kichwa": "interviews",
+    "Maudhui": "debates"
+  },
+  {
+    "Level": "Grammar: Reinforce advanced grammar by helping the learner recognize complex sentence structures",
+    "Somo_ID": "connectors",
+    "Kichwa": "verb forms",
+    "Maudhui": "reported speech where applicable"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate natural pronunciation through authentic listening examples. Help the learner recognize connected speech",
+    "Somo_ID": "reductions",
+    "Kichwa": "stress",
+    "Maudhui": "rhythm"
+  },
+  {
+    "Level": "Examples: Provide several advanced listening passages such as interviews",
+    "Somo_ID": "presentations",
+    "Kichwa": "lectures",
+    "Maudhui": "discussions"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations involving academic discussions",
+    "Somo_ID": "workplace meetings",
+    "Kichwa": "professional interviews",
+    "Maudhui": "social interactions"
+  },
+  {
+    "Level": "Practice: Ask the learner to listen to audio passages",
+    "Somo_ID": "identify key ideas",
+    "Kichwa": "summarize information",
+    "Maudhui": "infer speaker intentions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more advanced listening activities that evaluate vocabulary recognition",
+    "Somo_ID": "grammar awareness",
+    "Kichwa": "pronunciation recognition",
+    "Maudhui": "listening comprehension"
+  },
+  {
+    "Level": "Homework: Listen to an authentic podcast",
+    "Somo_ID": "interview",
+    "Kichwa": "lecture",
+    "Maudhui": "or news report in the target language for at least 20–30 minutes"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 17,
+    "Kichwa": "Advanced Reading",
+    "Maudhui": "Objectives: Teach the learner how to read"
+  },
+  {
+    "Level": "Vocabulary: Introduce and reinforce advanced vocabulary commonly found in academic articles",
+    "Somo_ID": "newspapers",
+    "Kichwa": "magazines",
+    "Maudhui": "research papers"
+  },
+  {
+    "Level": "Grammar: Reinforce advanced grammar through reading activities by helping the learner recognize complex sentence structures",
+    "Somo_ID": "connectors",
+    "Kichwa": "reference words",
+    "Maudhui": "paragraph organization"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of advanced reading vocabulary and key expressions. Encourage reading aloud with appropriate pronunciation",
+    "Somo_ID": "rhythm",
+    "Kichwa": "stress",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several advanced reading passages such as articles",
+    "Somo_ID": "essays",
+    "Kichwa": "reports",
+    "Maudhui": "editorials"
+  },
+  {
+    "Level": "Dialogue: Present a realistic discussion where speakers analyze a reading passage",
+    "Somo_ID": "summarize key ideas",
+    "Kichwa": "evaluate arguments",
+    "Maudhui": "explain unfamiliar vocabulary"
+  },
+  {
+    "Level": "Practice: Ask the learner to read advanced texts",
+    "Somo_ID": "identify key information",
+    "Kichwa": "summarize paragraphs",
+    "Maudhui": "infer meanings from context"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary knowledge",
+    "Somo_ID": "grammar recognition",
+    "Kichwa": "reading comprehension",
+    "Maudhui": "inference skills"
+  },
+  {
+    "Level": "Homework: Read an advanced article",
+    "Somo_ID": "essay",
+    "Kichwa": "or report in the target language",
+    "Maudhui": "summarize its main ideas"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 18,
+    "Kichwa": "Essay Writing",
+    "Maudhui": "Objectives: Teach the learner how to plan"
+  },
+  {
+    "Level": "Vocabulary: Introduce advanced vocabulary commonly used in academic essays",
+    "Somo_ID": "argumentative writing",
+    "Kichwa": "descriptive writing",
+    "Maudhui": "narrative writing"
+  },
+  {
+    "Level": "Grammar: Explain the grammar required for effective essay writing",
+    "Somo_ID": "including complex sentence structures",
+    "Kichwa": "paragraph organization",
+    "Maudhui": "cohesive devices"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of key academic vocabulary and essay-related expressions. Encourage learners to read their essays aloud to improve fluency",
+    "Somo_ID": "rhythm",
+    "Kichwa": "stress",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples of effective essay introductions",
+    "Somo_ID": "thesis statements",
+    "Kichwa": "body paragraphs",
+    "Maudhui": "supporting evidence"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a learner and an instructor discussing essay planning",
+    "Somo_ID": "thesis development",
+    "Kichwa": "organization",
+    "Maudhui": "revision"
+  },
+  {
+    "Level": "Practice: Ask the learner to brainstorm ideas",
+    "Somo_ID": "prepare outlines",
+    "Kichwa": "write introductions and body paragraphs",
+    "Maudhui": "support arguments with evidence"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "essay organization",
+    "Maudhui": "coherence"
+  },
+  {
+    "Level": "Homework: Plan and write a complete essay on a selected topic",
+    "Somo_ID": "revise it for grammar",
+    "Kichwa": "organization",
+    "Maudhui": "vocabulary"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 19,
+    "Kichwa": "Report Writing",
+    "Maudhui": "Objectives: Teach the learner how to plan"
+  },
+  {
+    "Level": "Vocabulary: Introduce advanced vocabulary related to reports",
+    "Somo_ID": "research",
+    "Kichwa": "observations",
+    "Maudhui": "findings"
+  },
+  {
+    "Level": "Grammar: Explain the grammar commonly used in report writing",
+    "Somo_ID": "including formal sentence structures",
+    "Kichwa": "passive constructions where appropriate",
+    "Maudhui": "objective language"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of report-writing vocabulary and formal expressions. Encourage learners to practice presenting reports aloud with clear articulation",
+    "Somo_ID": "appropriate stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples of report sections such as titles",
+    "Somo_ID": "executive summaries",
+    "Kichwa": "introductions",
+    "Maudhui": "objectives"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation between a learner and a supervisor",
+    "Somo_ID": "manager",
+    "Kichwa": "lecturer",
+    "Maudhui": "or client discussing report requirements"
+  },
+  {
+    "Level": "Practice: Ask the learner to organize information into report sections",
+    "Somo_ID": "summarize findings",
+    "Kichwa": "analyze data",
+    "Maudhui": "write recommendations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "organization",
+    "Maudhui": "analytical writing"
+  },
+  {
+    "Level": "Homework: Prepare a short report on a familiar topic",
+    "Somo_ID": "organize it using appropriate report sections",
+    "Kichwa": "revise it for grammar and clarity",
+    "Maudhui": "practice presenting the report aloud"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 20,
+    "Kichwa": "Email Writing",
+    "Maudhui": "Objectives: Teach the learner how to write clear"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to email communication",
+    "Somo_ID": "greetings",
+    "Kichwa": "subject lines",
+    "Maudhui": "requests"
+  },
+  {
+    "Level": "Grammar: Explain the grammar commonly used in email writing",
+    "Somo_ID": "including formal and informal sentence structures",
+    "Kichwa": "polite requests",
+    "Maudhui": "questions"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of email-related vocabulary and professional expressions. Encourage learners to read emails aloud to improve fluency",
+    "Somo_ID": "rhythm",
+    "Kichwa": "stress",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples of different types of emails",
+    "Somo_ID": "including professional inquiries",
+    "Kichwa": "job applications",
+    "Maudhui": "meeting requests"
+  },
+  {
+    "Level": "Dialogue: Present a realistic conversation where two or more people discuss email communication",
+    "Somo_ID": "clarify requests",
+    "Kichwa": "respond to messages",
+    "Maudhui": "confirm arrangements"
+  },
+  {
+    "Level": "Practice: Ask the learner to write different types of emails",
+    "Somo_ID": "organize information clearly",
+    "Kichwa": "edit messages for grammar and tone",
+    "Maudhui": "respond to sample emails"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "organization",
+    "Maudhui": "email etiquette"
+  },
+  {
+    "Level": "Homework: Write a professional email for a realistic situation",
+    "Somo_ID": "revise it for grammar",
+    "Kichwa": "tone",
+    "Maudhui": "organization"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 21,
+    "Kichwa": "Presentation Skills",
+    "Maudhui": "Objectives: Teach the learner how to prepare"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to presentations",
+    "Somo_ID": "public speaking",
+    "Kichwa": "visual aids",
+    "Maudhui": "slides"
+  },
+  {
+    "Level": "Grammar: Explain how to use presentation-related language in formal spoken communication. Introduce sentence structures for introducing topics",
+    "Somo_ID": "explaining ideas",
+    "Kichwa": "emphasizing important points",
+    "Maudhui": "transitioning between sections"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of presentation vocabulary and common presentation expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples of effective presentation openings",
+    "Somo_ID": "transitions",
+    "Kichwa": "explanations",
+    "Maudhui": "audience engagement techniques"
+  },
+  {
+    "Level": "Dialogue: Present a realistic interaction between a presenter and an audience",
+    "Somo_ID": "including introducing the topic",
+    "Kichwa": "explaining key points",
+    "Maudhui": "answering questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to prepare and deliver a short presentation",
+    "Somo_ID": "organize ideas into logical sections",
+    "Kichwa": "explain information clearly",
+    "Maudhui": "answer audience questions"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "organization"
+  },
+  {
+    "Level": "Homework: Prepare and practice a five-minute presentation on a topic of your choice",
+    "Somo_ID": "organize your presentation with a clear introduction",
+    "Kichwa": "body",
+    "Maudhui": "and conclusion"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 22,
+    "Kichwa": "Interview Preparation",
+    "Maudhui": "Objectives: Teach the learner how to prepare for and participate confidently in academic"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to interviews",
+    "Somo_ID": "careers",
+    "Kichwa": "education",
+    "Maudhui": "qualifications"
+  },
+  {
+    "Level": "Grammar: Explain how to use interview-related vocabulary in formal communication. Introduce sentence structures for self-introduction",
+    "Somo_ID": "describing experiences",
+    "Kichwa": "explaining achievements",
+    "Maudhui": "discussing career goals"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of interview vocabulary and professional expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples of common interview questions and well-structured responses related to education",
+    "Somo_ID": "work experience",
+    "Kichwa": "achievements",
+    "Maudhui": "challenges"
+  },
+  {
+    "Level": "Dialogue: Present a realistic interview between an interviewer and a candidate",
+    "Somo_ID": "demonstrating professional greetings",
+    "Kichwa": "introductions",
+    "Maudhui": "interview questions"
+  },
+  {
+    "Level": "Practice: Ask the learner to answer interview questions",
+    "Somo_ID": "introduce themselves professionally",
+    "Kichwa": "describe their experience and skills",
+    "Maudhui": "role-play interview scenarios"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "communication skills"
+  },
+  {
+    "Level": "Homework: Prepare answers to common interview questions",
+    "Somo_ID": "practice a professional self-introduction aloud",
+    "Kichwa": "participate in a mock interview if possible",
+    "Maudhui": "review today's vocabulary"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 23,
+    "Kichwa": "Problem Solving Discussions",
+    "Maudhui": "Objectives: Teach the learner how to participate effectively in discussions that involve identifying problems"
+  },
+  {
+    "Level": "Vocabulary: Introduce vocabulary related to problem-solving",
+    "Somo_ID": "critical thinking",
+    "Kichwa": "analysis",
+    "Maudhui": "decision-making"
+  },
+  {
+    "Level": "Grammar: Explain how to use problem-solving vocabulary in discussions. Introduce sentence structures for identifying problems",
+    "Somo_ID": "explaining causes and effects",
+    "Kichwa": "making suggestions",
+    "Maudhui": "evaluating options"
+  },
+  {
+    "Level": "Pronunciation: Demonstrate the correct pronunciation of problem-solving vocabulary and discussion expressions. Focus on clear articulation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide several examples showing how to analyze problems",
+    "Somo_ID": "compare possible solutions",
+    "Kichwa": "discuss advantages and disadvantages",
+    "Maudhui": "justify decisions"
+  },
+  {
+    "Level": "Dialogue: Present a realistic discussion where participants identify a problem",
+    "Somo_ID": "exchange ideas",
+    "Kichwa": "evaluate different solutions",
+    "Maudhui": "negotiate priorities"
+  },
+  {
+    "Level": "Practice: Ask the learner to analyze different scenarios",
+    "Somo_ID": "identify problems",
+    "Kichwa": "propose solutions",
+    "Maudhui": "justify recommendations"
+  },
+  {
+    "Level": "Quiz: Assess the learner with five or more activities that evaluate vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "pronunciation",
+    "Maudhui": "analytical thinking"
+  },
+  {
+    "Level": "Homework: Choose a real-life problem",
+    "Somo_ID": "identify its causes",
+    "Kichwa": "propose at least three possible solutions",
+    "Maudhui": "explain the advantages and disadvantages of each solution"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 24,
+    "Kichwa": "Fluency Practice",
+    "Maudhui": "Objectives: Help the learner develop natural fluency"
+  },
+  {
+    "Level": "Vocabulary: Review and expand advanced vocabulary from previous lessons",
+    "Somo_ID": "including academic",
+    "Kichwa": "professional",
+    "Maudhui": "social"
+  },
+  {
+    "Level": "Grammar: Reinforce previously learned grammar through spontaneous communication. Encourage the learner to use a variety of sentence structures",
+    "Somo_ID": "advanced grammar patterns",
+    "Kichwa": "linking expressions",
+    "Maudhui": "and appropriate language without focusing on isolated grammar drills."
+  },
+  {
+    "Level": "Pronunciation: Focus on improving overall fluency through clear pronunciation",
+    "Somo_ID": "natural rhythm",
+    "Kichwa": "stress",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Provide examples of fluent conversations",
+    "Somo_ID": "extended responses",
+    "Kichwa": "storytelling",
+    "Maudhui": "discussions"
+  },
+  {
+    "Level": "Dialogue: Present realistic conversations covering a variety of topics that require learners to respond spontaneously",
+    "Somo_ID": "express opinions",
+    "Kichwa": "explain ideas",
+    "Maudhui": "ask follow-up questions"
+  },
+  {
+    "Level": "Practice: Engage the learner in extended speaking activities",
+    "Somo_ID": "open-ended discussions",
+    "Kichwa": "debates",
+    "Maudhui": "role-plays"
+  },
+  {
+    "Level": "Quiz: Assess the learner with a comprehensive speaking evaluation that measures fluency",
+    "Somo_ID": "vocabulary range",
+    "Kichwa": "grammar accuracy",
+    "Maudhui": "pronunciation"
+  },
+  {
+    "Level": "Homework: Practice speaking in the target language for at least 20–30 minutes each day",
+    "Somo_ID": "discuss different topics with the AI tutor or another speaker",
+    "Kichwa": "record and evaluate your own speech",
+    "Maudhui": "review previous lessons"
+  },
+  {
+    "Level": "Advanced",
+    "Somo_ID": 25,
+    "Kichwa": "Final Assessment",
+    "Maudhui": "Objectives: Evaluate the learner's overall language proficiency after completing the Beginner"
+  },
+  {
+    "Level": "Vocabulary: Review and assess vocabulary from all course topics",
+    "Somo_ID": "including everyday communication",
+    "Kichwa": "education",
+    "Maudhui": "work"
+  },
+  {
+    "Level": "Grammar: Assess the learner's understanding and practical use of grammar covered throughout the course. Evaluate sentence structure",
+    "Somo_ID": "verb usage",
+    "Kichwa": "question formation",
+    "Maudhui": "descriptive language"
+  },
+  {
+    "Level": "Pronunciation: Evaluate pronunciation",
+    "Somo_ID": "stress",
+    "Kichwa": "rhythm",
+    "Maudhui": "intonation"
+  },
+  {
+    "Level": "Examples: Present integrated language tasks that combine vocabulary",
+    "Somo_ID": "grammar",
+    "Kichwa": "listening",
+    "Maudhui": "reading"
+  },
+  {
+    "Level": "Dialogue: Conduct realistic conversations covering a variety of familiar and unfamiliar topics. Assess the learner's ability to initiate conversations",
+    "Somo_ID": "maintain discussions",
+    "Kichwa": "ask and answer questions",
+    "Maudhui": "express opinions"
+  },
+  {
+    "Level": "Practice: Guide the learner through a complete assessment that includes listening comprehension",
+    "Somo_ID": "reading comprehension",
+    "Kichwa": "vocabulary exercises",
+    "Maudhui": "grammar tasks"
+  },
+  {
+    "Level": "Quiz: Conduct a comprehensive final examination covering all learning outcomes from the entire course. Include multiple-choice questions",
+    "Somo_ID": "matching activities",
+    "Kichwa": "fill-in-the-blank exercises",
+    "Maudhui": "sentence construction"
+  },
+  {
+    "Level": "Homework: Review the assessment feedback",
+    "Somo_ID": "continue practicing the target language daily through reading",
+    "Kichwa": "listening",
+    "Maudhui": "speaking"
+  }
+]
